@@ -1,0 +1,382 @@
+{
+ "fuente": "OSRM (router.project-osrm.org, coche) sobre © colaboradores de OpenStreetMap (ODbL)",
+ "fecha": "2026-11-27",
+ "nota": "Tiempos de OSRM sin tráfico ni paradas: orientativos. snap_*_m = distancia del punto pedido a la carretera donde empieza o acaba la ruta.",
+ "casa": {
+  "lat": 43.088234,
+  "lon": -6.143194,
+  "fuente": "data/lugar-casa.json (Lugar 3D: Dirección General del Catastro (INSPIRE wfsBU y Consulta_DNPRC, 2026-11-27); ortofoto PNOA (© IGN, CC BY 4.0); cota del MDT05 del IGN (CC BY 4.0). Comprobación en LUGAR.md, «La casa».)"
+ },
+ "orden": [
+  "farrapona",
+  "pola",
+  "centro",
+  "valle",
+  "vildas",
+  "veigas",
+  "puerto",
+  "prehistoria",
+  "casaoso",
+  "belmonte",
+  "villablino",
+  "oviedo",
+  "aeropuerto",
+  "leon"
+ ],
+ "sitios": {
+  "farrapona": {
+   "nombre": "Alto de La Farrapona",
+   "tipo": "El aparcamiento del puerto: desde aquí, a pie a los lagos",
+   "grupo": "parque",
+   "icono": "montana",
+   "osm": "way/360922081",
+   "osm_nombre": "Alto de La Farrapona",
+   "lat": 43.05706,
+   "lon": -6.09039,
+   "recta_km": 5.51,
+   "coche": {
+    "km": 7.58,
+    "minutos": 15,
+    "carreteras": [
+     "SD-2"
+    ],
+    "snap_origen_m": 18,
+    "snap_destino_m": 0
+   }
+  },
+  "pola": {
+   "nombre": "Pola de Somiedo",
+   "tipo": "La capital del concejo: tiendas, farmacia y centro de salud",
+   "grupo": "parque",
+   "icono": "ciudad",
+   "osm": "node/128529689",
+   "osm_nombre": "Pola de Somiedo",
+   "lat": 43.09315,
+   "lon": -6.25725,
+   "recta_km": 9.28,
+   "coche": {
+    "km": 15.2,
+    "minutos": 23,
+    "carreteras": [
+     "SD-1",
+     "AS-227"
+    ],
+    "snap_origen_m": 18,
+    "snap_destino_m": 5
+   }
+  },
+  "centro": {
+   "nombre": "Centro de Interpretación del Parque",
+   "tipo": "Información del Parque Natural, en Pola de Somiedo",
+   "grupo": "parque",
+   "icono": "info",
+   "osm": "way/431476435",
+   "osm_nombre": "Centro de Interpretación Parque Natural de Somiedo",
+   "lat": 43.09229,
+   "lon": -6.2562,
+   "recta_km": 9.19,
+   "coche": {
+    "km": 15.34,
+    "minutos": 23,
+    "carreteras": [
+     "SD-1",
+     "AS-227"
+    ],
+    "snap_origen_m": 18,
+    "snap_destino_m": 27
+   }
+  },
+  "valle": {
+   "nombre": "Valle de Lago",
+   "tipo": "De aquí sale la senda al Lago del Valle",
+   "grupo": "parque",
+   "icono": "lago",
+   "osm": "node/1019268840",
+   "osm_nombre": "Valle de Lago",
+   "lat": 43.07309,
+   "lon": -6.20105,
+   "recta_km": 4.99,
+   "coche": {
+    "km": 23.21,
+    "minutos": 35,
+    "carreteras": [
+     "SD-1",
+     "AS-227"
+    ],
+    "snap_origen_m": 18,
+    "snap_destino_m": 13
+   }
+  },
+  "vildas": {
+   "nombre": "Villar de Vildas",
+   "tipo": "De aquí se sube a pie a la braña de La Pornacal",
+   "grupo": "parque",
+   "icono": "pie",
+   "osm": "node/1025222988",
+   "osm_nombre": "Villar de Vildas",
+   "lat": 43.09081,
+   "lon": -6.3364,
+   "recta_km": 15.69,
+   "coche": {
+    "km": 33.97,
+    "minutos": 48,
+    "carreteras": [
+     "SD-1",
+     "AS-227"
+    ],
+    "snap_origen_m": 18,
+    "snap_destino_m": 4
+   }
+  },
+  "veigas": {
+   "nombre": "Veigas",
+   "tipo": "El Ecomuseo de Somiedo está en este pueblo (no figura en el mapa: se mide hasta el pueblo)",
+   "grupo": "parque",
+   "icono": "museo",
+   "osm": "node/1019327872",
+   "osm_nombre": "Veigas",
+   "lat": 43.10373,
+   "lon": -6.21469,
+   "recta_km": 6.06,
+   "coche": {
+    "km": 8.3,
+    "minutos": 13,
+    "carreteras": [
+     "SD-1"
+    ],
+    "snap_origen_m": 18,
+    "snap_destino_m": 4
+   }
+  },
+  "puerto": {
+   "nombre": "Puerto de Somiedo",
+   "tipo": "El alto hacia León, a 1.485 m",
+   "grupo": "parque",
+   "icono": "montana",
+   "osm": "node/1514399648",
+   "osm_nombre": "Puerto de Somiedo",
+   "lat": 43.03035,
+   "lon": -6.23124,
+   "recta_km": 9.62,
+   "coche": {
+    "km": 26.49,
+    "minutos": 37,
+    "carreteras": [
+     "SD-1",
+     "AS-227"
+    ],
+    "snap_origen_m": 18,
+    "snap_destino_m": 0
+   }
+  },
+  "prehistoria": {
+   "nombre": "Parque de la Prehistoria",
+   "tipo": "Museo de arte rupestre, en Teverga",
+   "grupo": "valle",
+   "icono": "museo",
+   "osm": "way/218722112",
+   "osm_nombre": "Parque de la Prehistoria",
+   "lat": 43.13678,
+   "lon": -6.07605,
+   "recta_km": 7.67,
+   "coche": {
+    "km": 42.19,
+    "minutos": 53,
+    "carreteras": [
+     "SD-1",
+     "AS-227",
+     "AS-265",
+     "AS-228"
+    ],
+    "snap_origen_m": 18,
+    "snap_destino_m": 111
+   }
+  },
+  "casaoso": {
+   "nombre": "Casa del Oso",
+   "tipo": "Centro de la Fundación Oso Pardo, en Proaza",
+   "grupo": "valle",
+   "icono": "parque",
+   "osm": "node/1077046436",
+   "osm_nombre": "Casa del Oso",
+   "lat": 43.25648,
+   "lon": -6.01181,
+   "recta_km": 21.53,
+   "coche": {
+    "km": 53.87,
+    "minutos": 67,
+    "carreteras": [
+     "SD-1",
+     "AS-227",
+     "AS-265",
+     "AS-228"
+    ],
+    "snap_origen_m": 18,
+    "snap_destino_m": 7
+   }
+  },
+  "belmonte": {
+   "nombre": "Belmonte de Miranda",
+   "tipo": "La villa del valle del Pigüeña, de camino a Oviedo",
+   "grupo": "valle",
+   "icono": "ciudad",
+   "osm": "node/2377539449",
+   "osm_nombre": "Belmonte",
+   "lat": 43.28305,
+   "lon": -6.21765,
+   "recta_km": 22.49,
+   "coche": {
+    "km": 37.85,
+    "minutos": 47,
+    "carreteras": [
+     "SD-1",
+     "AS-227"
+    ],
+    "snap_origen_m": 18,
+    "snap_destino_m": 36
+   }
+  },
+  "villablino": {
+   "nombre": "Villablino",
+   "tipo": "Laciana, al otro lado del puerto (León)",
+   "grupo": "fuera",
+   "icono": "ciudad",
+   "osm": "node/255433504",
+   "osm_nombre": "Villablino",
+   "lat": 42.93887,
+   "lon": -6.31834,
+   "recta_km": 21.88,
+   "coche": {
+    "km": 47,
+    "minutos": 60,
+    "carreteras": [
+     "SD-1",
+     "AS-227",
+     "LE-495",
+     "LE-491",
+     "CL-626"
+    ],
+    "snap_origen_m": 18,
+    "snap_destino_m": 11
+   }
+  },
+  "oviedo": {
+   "nombre": "Oviedo",
+   "tipo": "Ciudad",
+   "grupo": "fuera",
+   "icono": "ciudad",
+   "osm": "node/493395619",
+   "osm_nombre": "Oviedo",
+   "lat": 43.36186,
+   "lon": -5.84836,
+   "recta_km": 38.68,
+   "coche": {
+    "km": 86.48,
+    "minutos": 91,
+    "carreteras": [
+     "SD-1",
+     "AS-227",
+     "AS-15",
+     "A-63",
+     "N-630"
+    ],
+    "snap_origen_m": 18,
+    "snap_destino_m": 16
+   }
+  },
+  "aeropuerto": {
+   "nombre": "Aeropuerto de Asturias",
+   "tipo": "Aeropuerto",
+   "grupo": "fuera",
+   "icono": "avion",
+   "osm": "way/35951935",
+   "osm_nombre": "Aeropuerto de Asturias",
+   "lat": 43.5616,
+   "lon": -6.03307,
+   "recta_km": 53.38,
+   "coche": {
+    "km": 80.96,
+    "minutos": 92,
+    "carreteras": [
+     "SD-1",
+     "AS-227",
+     "AS-15",
+     "AS-16",
+     "A-8",
+     "AI-82"
+    ],
+    "snap_origen_m": 18,
+    "snap_destino_m": 226
+   }
+  },
+  "leon": {
+   "nombre": "León",
+   "tipo": "Ciudad",
+   "grupo": "fuera",
+   "icono": "ciudad",
+   "osm": "node/31432063",
+   "osm_nombre": "León",
+   "lat": 42.599,
+   "lon": -5.56824,
+   "recta_km": 71.81,
+   "coche": {
+    "km": 100.89,
+    "minutos": 112,
+    "carreteras": [
+     "SD-2",
+     "LE-2401",
+     "LE-481",
+     "CL-626",
+     "AP-66",
+     "N-120"
+    ],
+    "snap_origen_m": 18,
+    "snap_destino_m": 189
+   }
+  },
+  "madrid": {
+   "nombre": "Madrid",
+   "tipo": "Ciudad",
+   "grupo": "llegar",
+   "icono": "ciudad",
+   "osm": "node/21068295",
+   "osm_nombre": "Madrid",
+   "lat": 40.41678,
+   "lon": -3.70351,
+   "recta_km": 359.44,
+   "coche": {
+    "km": 424.77,
+    "minutos": 322,
+    "carreteras": [
+     "SD-2",
+     "LE-2401",
+     "LE-481",
+     "CL-626",
+     "AP-66",
+     "A-66",
+     "A-6",
+     "AP-6"
+    ],
+    "snap_origen_m": 18,
+    "snap_destino_m": 92
+   }
+  }
+ },
+ "llegar": {
+  "madrid": {
+   "por": "puerto de Somiedo y Pola de Somiedo",
+   "km": 450.6,
+   "minutos": 335,
+   "carreteras": [
+    "A-6",
+    "AP-6",
+    "A-66",
+    "AP-66",
+    "CL-626",
+    "LE-495",
+    "AS-227",
+    "SD-1"
+   ]
+  }
+ }
+}

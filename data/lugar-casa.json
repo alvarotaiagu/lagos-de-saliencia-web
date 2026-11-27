@@ -1,0 +1,330 @@
+{
+ "lat": 43.088234,
+ "lon": -6.143194,
+ "cota": 1097,
+ "catastro": "C00301200QH37C",
+ "fuente": "Dirección General del Catastro (INSPIRE wfsBU y Consulta_DNPRC, 2026-11-27); ortofoto PNOA (© IGN, CC BY 4.0); cota del MDT05 del IGN (CC BY 4.0). Comprobación en LUGAR.md, «La casa».",
+ "nombre": "Lagos de Saliencia",
+ "direccion": "La Torre s/n, 33840 Saliencia (Somiedo). En el Catastro: LG SALIENCIA 12(A) 33840 SOMIEDO (ASTURIAS)",
+ "catastroFicha": {
+  "direccion": "LG SALIENCIA 12(A) 33840 SOMIEDO (ASTURIAS)",
+  "uso": "Ocio y Hosteleria",
+  "m2Construidos": 399,
+  "ano": 2007,
+  "plantas": [
+   {
+    "planta": "SM",
+    "uso": "ALMACEN",
+    "m2": 101
+   },
+   {
+    "planta": "00",
+    "uso": "HOTELERO",
+    "m2": 108
+   },
+   {
+    "planta": "00",
+    "uso": "SOPORT. 50%",
+    "m2": 2
+   },
+   {
+    "planta": "01",
+    "uso": "HOTELERO",
+    "m2": 112
+   },
+   {
+    "planta": "+1",
+    "uso": "HOTELERO",
+    "m2": 76
+   }
+  ]
+ },
+ "gpsTurismoAsturias": {
+  "lat": 43.0881539,
+  "lon": -6.1432806,
+  "aMetros": 11.3,
+  "nota": "Cae en la plaza, delante de la fachada principal de esta casa: es la casa buena."
+ },
+ "fachada": {
+  "rumbo": 216,
+  "nota": "acimut hacia el que mira la fachada de la galería (suroeste, a la plaza)"
+ },
+ "cuerpo": {
+  "largo": 13.0,
+  "fondo": 7.1
+ },
+ "planta": [
+  {
+   "id": "C00301200QH37C_part1",
+   "pisos": 4,
+   "anillo": [
+    [
+     3.04,
+     8.65
+    ],
+    [
+     2.07,
+     7.87
+    ],
+    [
+     0.85,
+     6.98
+    ],
+    [
+     -1.43,
+     5.21
+    ],
+    [
+     -2.57,
+     4.32
+    ],
+    [
+     -4.11,
+     3.21
+    ],
+    [
+     -6.96,
+     0.99
+    ],
+    [
+     -4.27,
+     -3.22
+    ],
+    [
+     -3.46,
+     -2.67
+    ],
+    [
+     -2.57,
+     -3.89
+    ],
+    [
+     -1.35,
+     -3.0
+    ],
+    [
+     -2.24,
+     -1.78
+    ],
+    [
+     4.1,
+     2.54
+    ],
+    [
+     4.99,
+     1.32
+    ],
+    [
+     6.21,
+     2.21
+    ],
+    [
+     5.32,
+     3.43
+    ],
+    [
+     6.38,
+     4.21
+    ],
+    [
+     3.69,
+     7.87
+    ]
+   ]
+  },
+  {
+   "id": "C00301200QH37C_part2",
+   "pisos": 2,
+   "anillo": [
+    [
+     -3.38,
+     5.32
+    ],
+    [
+     -4.84,
+     4.21
+    ],
+    [
+     -4.11,
+     3.21
+    ],
+    [
+     -2.57,
+     4.32
+    ]
+   ]
+  },
+  {
+   "id": "C00301200QH37C_part3",
+   "pisos": 3,
+   "anillo": [
+    [
+     6.38,
+     4.21
+    ],
+    [
+     5.32,
+     3.43
+    ],
+    [
+     6.21,
+     2.21
+    ],
+    [
+     4.99,
+     1.32
+    ],
+    [
+     4.1,
+     2.54
+    ],
+    [
+     -2.24,
+     -1.78
+    ],
+    [
+     -1.35,
+     -3.0
+    ],
+    [
+     -2.57,
+     -3.89
+    ],
+    [
+     -3.46,
+     -2.67
+    ],
+    [
+     -4.27,
+     -3.22
+    ],
+    [
+     -2.97,
+     -5.33
+    ],
+    [
+     7.92,
+     2.21
+    ]
+   ]
+  },
+  {
+   "id": "C00301200QH37C_part4",
+   "pisos": 3,
+   "anillo": [
+    [
+     -2.16,
+     6.21
+    ],
+    [
+     -3.38,
+     5.32
+    ],
+    [
+     -2.57,
+     4.32
+    ],
+    [
+     -1.43,
+     5.21
+    ]
+   ]
+  },
+  {
+   "id": "C00301200QH37C_part5",
+   "pisos": 2,
+   "anillo": [
+    [
+     0.12,
+     7.98
+    ],
+    [
+     -0.78,
+     7.2
+    ],
+    [
+     -2.16,
+     6.21
+    ],
+    [
+     -1.43,
+     5.21
+    ],
+    [
+     0.85,
+     6.98
+    ]
+   ]
+  },
+  {
+   "id": "C00301200QH37C_part6",
+   "pisos": 3,
+   "anillo": [
+    [
+     1.33,
+     8.87
+    ],
+    [
+     0.12,
+     7.98
+    ],
+    [
+     0.85,
+     6.98
+    ],
+    [
+     2.07,
+     7.87
+    ]
+   ]
+  },
+  {
+   "id": "C00301200QH37C_part7",
+   "pisos": 2,
+   "anillo": [
+    [
+     3.04,
+     8.65
+    ],
+    [
+     2.39,
+     9.65
+    ],
+    [
+     1.33,
+     8.87
+    ],
+    [
+     2.07,
+     7.87
+    ]
+   ]
+  }
+ ],
+ "horreo": {
+  "catastro": "C00309600QH37C",
+  "probable": true,
+  "uso": "ALMACEN",
+  "m2": 27,
+  "planta": [
+   [
+    1.01,
+    18.97
+   ],
+   [
+    -4.76,
+    18.41
+   ],
+   [
+    -4.27,
+    13.75
+   ],
+   [
+    1.5,
+    14.31
+   ]
+  ],
+  "nota": "Almacén de una planta de 27 m² donde las fotos enseñan el hórreo (delante a la derecha). Que sea el hórreo es deducción, no dato del Catastro."
+ },
+ "coordenadas": "planta y hórreo en metros desde el centro de la casa: x al este, z al sur"
+}

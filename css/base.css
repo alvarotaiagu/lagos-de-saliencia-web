@@ -1,0 +1,122 @@
+/* Lagos de Saliencia · «Cada uno, su color» · variables y base.
+   Contrato con Lugar 3D: estas variables las define la Web y Lugar SOLO las lee (--fondo, --superficie, --texto,
+   --texto-suave, --marca, --acento, --linea, --letra-titular, --letra-texto, --letra-cifras y los cinco colores
+   --amarillo, --naranja, --azul-apto, --rojo, --naranja-buhardilla). #lugar es una sección OSCURA: aquí se redefinen
+   dentro de #lugar las de texto para fondo oscuro.
+   La marca es el AZUL COBALTO de la fachada y del logo. Medido: fachada #132A84 (a la sombra) y #224DAE (al sol), logo
+   #3342B4. Como fondo se usa el del logo, #3342B4 (texto blanco 8,1:1): es el que está pintado en la placa de la puerta.
+   Los cinco colores de apartamento salen de sus paredes (DATOS los mide oscuros por la luz de las fotos; aquí, aclarados
+   al color de pintura que se ve) y SOLO se usan para su apartamento: su banda, su ficha, su índice y su calendario.
+   El resto de la web es azul, piedra y madera. Contraste comprobado con scripts/paleta.mjs (WCAG y APCA). */
+:root {
+  --fondo: #E7E8E3;            /* piedra clara: el gris del sillarejo de la planta baja, muy aclarado */
+  --fondo-2: #DADBD5;          /* piedra: tramo alterno */
+  --superficie: #F4F4F1;       /* fichas y cajas */
+  --texto: #0E1633;            /* tinta: el cobalto llevado casi a negro */
+  --texto-suave: #464C60;
+  --marca: #3342B4;            /* el azul cobalto del logo y de la fachada */
+  --cobalto: #3342B4;
+  --cobalto-hondo: #26338F;    /* la fachada a la sombra */
+  --acento: #3342B4;           /* botón principal (texto blanco) */
+  --acento-fuerte: #26338F;
+  --acento-texto: #2E3CA6;     /* enlaces y foco sobre la piedra */
+  --sobre-acento: #FFFFFF;
+  --foco: #2E3CA6;
+  --linea: #C3C5BD;
+  --linea-fuerte: #8E9187;
+  --madera: #7A4A2A;           /* la galería de madera (marcos y filetes, nunca texto pequeño) */
+  --madera-oscura: #5A341C;
+  --cuarteron: #F4F1EA;        /* el blanco de los cuarterones de la galería */
+
+  /* los cinco: pintura (bandas, rayas, filetes) y su pareja de texto */
+  --amarillo: #E3B132;            --amarillo-fondo: #E3B132;            --amarillo-texto: #0E1633; --amarillo-suave: #33301F;
+  --naranja: #D9621C;             --naranja-fondo: #AF4B16;             --naranja-texto: #FFFFFF;  --naranja-suave: #FFF2EA;
+  --azul-apto: #243A73;           --azul-apto-fondo: #243A73;           --azul-apto-texto: #FFFFFF; --azul-apto-suave: #D3DBF2;
+  --rojo: #C93A22;                --rojo-fondo: #B2321C;                --rojo-texto: #FFFFFF;     --rojo-suave: #FCE1DB;
+  --naranja-buhardilla: #F2962E;  --naranja-buhardilla-fondo: #F2962E;  --naranja-buhardilla-texto: #0E1633; --naranja-buhardilla-suave: #3A2B17;
+  --raya: #F4F1EA;                /* el blanco de las rayas de sus paredes */
+
+  --letra-titular: "Mona Sans", "Mona Sans reserva", Arial, sans-serif;
+  --letra-texto: "Mona Sans", "Mona Sans reserva", Arial, sans-serif;
+  --letra-cifras: "Mona Sans", "Mona Sans reserva", Arial, sans-serif;
+  --cabecera: 64px;
+  --margen: clamp(16px, 4vw, 56px);
+  --env: min(1280px, calc(100vw - 2 * var(--margen)));
+  --radio: 0px;                /* todo recto, como las bandas y las rayas: fotos, fichas, botones, campos */
+  --curva: cubic-bezier(.2, .8, .2, 1);
+  color-scheme: light;
+}
+/* el azul de la fachada: portada, «La casa» y el pie */
+.cobalto {
+  --fondo: #3342B4;
+  --fondo-2: #2B39A0;
+  --superficie: #26338F;
+  --texto: #FFFFFF;
+  --texto-suave: #DDE2FB;
+  --acento: #FFFFFF;
+  --acento-fuerte: #E7EAFC;
+  --acento-texto: #FFFFFF;
+  --sobre-acento: #1F2A78;
+  --foco: #FFFFFF;
+  --linea: #5866C6;
+  --linea-fuerte: #8D97DC;
+  color-scheme: dark;
+}
+/* la noche: el 3D (#lugar) */
+#lugar, .noche {
+  --fondo: #0C1230;
+  --fondo-2: #121A40;
+  --superficie: #18214D;
+  --texto: #EEF0F8;
+  --texto-suave: #AEB6D6;
+  --marca: #9FB0FF;
+  --acento: #A9B7FF;
+  --acento-fuerte: #C9D2FF;
+  --acento-texto: #AFBDFF;
+  --sobre-acento: #0C1230;
+  --foco: #AFBDFF;
+  --linea: #2A3466;
+  --linea-fuerte: #4A568E;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; overflow-x: clip; scroll-padding-top: calc(var(--cabecera) + 8px); }
+body {
+  margin: 0; background: var(--fondo); color: var(--texto);
+  font: 400 1.0625rem/1.6 var(--letra-texto);
+  font-stretch: 100%;
+  font-feature-settings: "kern", "liga";
+  overflow-x: clip;
+}
+img, svg, video, canvas { display: block; max-width: 100%; }
+img { height: auto; }
+picture { display: block; }
+h1, h2, h3, h4 { margin: 0; font-weight: 700; line-height: 1.02; text-wrap: balance; }
+p { margin: 0 0 1em; text-wrap: pretty; }
+a { color: var(--acento-texto); text-underline-offset: .2em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+ul, ol { margin: 0; padding: 0; }
+.cifra { font-family: var(--letra-cifras); font-variant-numeric: tabular-nums lining-nums; }
+.vh { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.env { width: var(--env); margin-inline: auto; }
+[hidden] { display: none !important; }
+.ico { width: 24px; height: 24px; fill: currentColor; flex: none; }
+.sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+
+/* el foco del teclado con la forma del motivo: una muestra de pintura. Rectángulo recto (como las bandas) con su
+   filete del color del fondo y, a la izquierda, la banda gruesa (PLIEGO §5 bis) */
+:focus-visible {
+  outline: 2px solid var(--foco);
+  outline-offset: 4px;
+  box-shadow: -10px 0 0 -4px var(--foco);
+  border-radius: 0;
+}
+.saltar { position: absolute; left: 12px; top: -60px; z-index: 60; background: var(--texto); color: var(--fondo); padding: 10px 16px; }
+.saltar:focus { top: 12px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: 0s !important; transition-delay: 0s !important; scroll-behavior: auto !important; }
+}

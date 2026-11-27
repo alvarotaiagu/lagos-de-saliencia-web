@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Propuesta de web para Lagos de Saliencia (apartamentos rurales, Saliencia, Somiedo). No la han encargado: maqueta
+     local, sin publicar. Se edita este *.src.html; index.html lo genera construir.mjs. -->
+<title>Lagos de Saliencia · Cinco apartamentos rurales en Saliencia, Somiedo</title>
+<meta name="description" content="Cinco apartamentos rurales de 3 llaves en Saliencia (Somiedo, Asturias), cada uno pintado de su color, con sauna, gimnasio y terraza, debajo de los lagos de Saliencia.">
+<meta property="og:title" content="Lagos de Saliencia · Apartamentos rurales en Somiedo">
+<meta property="og:description" content="Una casa de piedra con el cuerpo azul y cinco apartamentos, cada uno de su color. Saliencia, Somiedo.">
+<!-- script bloqueante: clase «js», entrar siempre arriba (checklist 12), ?sin-webgl y el mando de maqueta. -->
+<script>
+(function (d, w) {
+  var h = d.documentElement;
+  h.classList.add('js');
+  w.Saliencia = w.Saliencia || {};
+  try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch (e) {}
+  if (!location.hash) w.scrollTo(0, 0);
+  try {
+    var q = new URLSearchParams(location.search);
+    if (q.has('sin-webgl')) h.classList.add('sin-webgl');
+    // MANDO DE MAQUETA (no viaja al cliente): solo con ?revision
+    if (q.has('revision')) {
+      h.classList.add('revision');
+      if (q.get('densidad') === 'sobria') h.classList.add('densidad-sobria');
+    }
+    // fin del MANDO DE MAQUETA
+  } catch (e) {}
+})(document, window);
+</script>
+<link rel="preload" href="fuentes/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fuentes.css?v=a6c65cce">
+<link rel="stylesheet" href="css/base.css?v=12e50f48">
+<link rel="stylesheet" href="css/estilos.css?v=51115a67">
+<link rel="stylesheet" href="css/lugar.css?v=77807e0e">
+<link rel="icon" href="marca/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="marca/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="marca/apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#3342B4">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<!-- Iconos: Phosphor Icons «light» (MIT, phosphoricons.com). Sprite generado por scripts/iconos.mjs: no editar a mano. -->
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+<symbol id="i-cama" viewBox="0 0 256 256"><path d="M216,74H30V48a6,6,0,0,0-12,0V208a6,6,0,0,0,12,0V174H242v34a6,6,0,0,0,12,0V112A38,38,0,0,0,216,74ZM30,86h76v76H30Zm88,76V86h98a26,26,0,0,1,26,26v50Z"/></symbol>
+<symbol id="i-personas" viewBox="0 0 256 256"><path d="M112.6,158.43a58,58,0,1,0-57.2,0A93.83,93.83,0,0,0,5.21,196.72a6,6,0,0,0,10.05,6.56,82,82,0,0,1,137.48,0,6,6,0,0,0,10-6.56A93.83,93.83,0,0,0,112.6,158.43ZM38,108a46,46,0,1,1,46,46A46.06,46.06,0,0,1,38,108Zm211,97a6,6,0,0,1-8.3-1.74A81.8,81.8,0,0,0,172,166a6,6,0,0,1,0-12,46,46,0,1,0-17.08-88.73,6,6,0,1,1-4.46-11.14,58,58,0,0,1,50.14,104.3,93.83,93.83,0,0,1,50.19,38.29A6,6,0,0,1,249,205Z"/></symbol>
+<symbol id="i-puerta" viewBox="0 0 256 256"><path d="M232,218H206V40a14,14,0,0,0-14-14H64A14,14,0,0,0,50,40V218H24a6,6,0,0,0,0,12H232a6,6,0,0,0,0-12ZM194,40V218H174V38h18A2,2,0,0,1,194,40ZM62,40a2,2,0,0,1,2-2h98V218H62Zm80,92a10,10,0,1,1-10-10A10,10,0,0,1,142,132Z"/></symbol>
+<symbol id="i-ducha" viewBox="0 0 256 256"><path d="M62,236a10,10,0,1,1-10-10A10,10,0,0,1,62,236Zm22-42a10,10,0,1,0,10,10A10,10,0,0,0,84,194Zm-64,0a10,10,0,1,0,10,10A10,10,0,0,0,20,194Zm32-32a10,10,0,1,0,10,10A10,10,0,0,0,52,162ZM254,40a6,6,0,0,1-6,6H218.49l-28.9,28.89L167.83,202.32a14,14,0,0,1-23.71,7.57l-98-98a14,14,0,0,1,7.6-23.71l127.4-21.76,30.65-30.65A6,6,0,0,1,216,34h32A6,6,0,0,1,254,40ZM176.66,79.34,55.7,100a2,2,0,0,0-1.11,3.39l98,98a2,2,0,0,0,3.39-1.09Z"/></symbol>
+<symbol id="i-fuego" viewBox="0 0 256 256"><path d="M181.92,153A55.58,55.58,0,0,1,137,197.92a7,7,0,0,1-1,.08,6,6,0,0,1-1-11.92c17.38-2.92,32.13-17.68,35.08-35.08a6,6,0,1,1,11.84,2ZM214,144a86,86,0,0,1-172,0c0-27.47,10.85-55.61,32.25-83.64a6,6,0,0,1,9-.67l26.34,25.56,23.09-63.31a6,6,0,0,1,9.47-2.56C163.72,37.33,214,85.4,214,144Zm-12,0c0-48.4-38.65-89.84-61.07-109.8L117.64,98.06a6,6,0,0,1-9.82,2.25l-28-27.22C62.67,97.13,54,121,54,144a74,74,0,0,0,148,0Z"/></symbol>
+<symbol id="i-cocina" viewBox="0 0 256 256"><path d="M90,48V16a6,6,0,0,1,12,0V48a6,6,0,0,1-12,0Zm38,6a6,6,0,0,0,6-6V16a6,6,0,0,0-12,0V48A6,6,0,0,0,128,54Zm32,0a6,6,0,0,0,6-6V16a6,6,0,0,0-12,0V48A6,6,0,0,0,160,54Zm91.6,46.8L222,123v61a30,30,0,0,1-30,30H64a30,30,0,0,1-30-30V123L4.4,100.8a6,6,0,0,1,7.2-9.6L34,108V80a6,6,0,0,1,6-6H216a6,6,0,0,1,6,6v28l22.4-16.8a6,6,0,0,1,7.2,9.6ZM210,86H46v98a18,18,0,0,0,18,18H192a18,18,0,0,0,18-18Z"/></symbol>
+<symbol id="i-calefaccion" viewBox="0 0 256 256"><path d="M134,154.6V88a6,6,0,0,0-12,0v66.6a30,30,0,1,0,12,0ZM128,202a18,18,0,1,1,18-18A18,18,0,0,1,128,202Zm38-67V48a38,38,0,0,0-76,0v87a62,62,0,1,0,76,0Zm-38,99a50,50,0,0,1-28.57-91A6,6,0,0,0,102,138V48a26,26,0,0,1,52,0v90a6,6,0,0,0,2.57,4.92A50,50,0,0,1,128,234Z"/></symbol>
+<symbol id="i-toalla" viewBox="0 0 256 256"><path d="M200,26H72A22,22,0,0,0,50,48V216a14,14,0,0,0,14,14H176a14,14,0,0,0,14-14V48a10,10,0,0,1,20,0V152a6,6,0,0,0,12,0V48A22,22,0,0,0,200,26ZM72,38H180.41A21.84,21.84,0,0,0,178,48V186H62V48A10,10,0,0,1,72,38ZM176,218H64a2,2,0,0,1-2-2V198H178v18A2,2,0,0,1,176,218Z"/></symbol>
+<symbol id="i-tele" viewBox="0 0 256 256"><path d="M216,66H142.48l37.76-37.76a6,6,0,0,0-8.48-8.48L128,63.51,84.24,19.76a6,6,0,1,0-8.48,8.48L113.52,66H40A14,14,0,0,0,26,80V200a14,14,0,0,0,14,14H216a14,14,0,0,0,14-14V80A14,14,0,0,0,216,66Zm2,134a2,2,0,0,1-2,2H40a2,2,0,0,1-2-2V80a2,2,0,0,1,2-2H216a2,2,0,0,1,2,2Z"/></symbol>
+<symbol id="i-sauna" viewBox="0 0 256 256"><path d="M126,154.6V48a6,6,0,0,0-12,0V154.6a30,30,0,1,0,12,0ZM120,202a18,18,0,1,1,18-18A18,18,0,0,1,120,202Zm38-67V48a38,38,0,0,0-76,0v87a62,62,0,1,0,76,0Zm-38,99a50,50,0,0,1-28.57-91A6,6,0,0,0,94,138V48a26,26,0,0,1,52,0v90a6,6,0,0,0,2.57,4.92A50,50,0,0,1,120,234ZM179,79.68a6,6,0,0,1,1.75-8.3c14.14-9.21,24.95-4.61,33.63-.9,7.9,3.37,13.6,5.8,22.37.09a6,6,0,1,1,6.55,10.05c-6.12,4-11.62,5.39-16.59,5.39-6.51,0-12.11-2.39-17-4.49-7.89-3.37-13.59-5.8-22.37-.09A6,6,0,0,1,179,79.68ZM245,104.32a6,6,0,0,1-1.76,8.3c-6.12,4-11.62,5.39-16.59,5.39-6.51,0-12.11-2.39-17-4.49-7.89-3.37-13.59-5.8-22.37-.09a6,6,0,0,1-6.55-10.05c14.14-9.21,24.95-4.6,33.63-.9,7.9,3.37,13.6,5.8,22.37.09A6,6,0,0,1,245,104.32Z"/></symbol>
+<symbol id="i-gimnasio" viewBox="0 0 256 256"><path d="M248,122H238V88a14,14,0,0,0-14-14H206V64a14,14,0,0,0-14-14H168a14,14,0,0,0-14,14v58H102V64A14,14,0,0,0,88,50H64A14,14,0,0,0,50,64V74H32A14,14,0,0,0,18,88v34H8a6,6,0,0,0,0,12H18v34a14,14,0,0,0,14,14H50v10a14,14,0,0,0,14,14H88a14,14,0,0,0,14-14V134h52v58a14,14,0,0,0,14,14h24a14,14,0,0,0,14-14V182h18a14,14,0,0,0,14-14V134h10a6,6,0,0,0,0-12ZM32,170a2,2,0,0,1-2-2V88a2,2,0,0,1,2-2H50v84Zm58,22a2,2,0,0,1-2,2H64a2,2,0,0,1-2-2V64a2,2,0,0,1,2-2H88a2,2,0,0,1,2,2Zm104,0a2,2,0,0,1-2,2H168a2,2,0,0,1-2-2V64a2,2,0,0,1,2-2h24a2,2,0,0,1,2,2Zm32-24a2,2,0,0,1-2,2H206V86h18a2,2,0,0,1,2,2Z"/></symbol>
+<symbol id="i-terraza" viewBox="0 0 256 256"><path d="M240,154H197.28a70.91,70.91,0,0,0,.72-10,70,70,0,0,0-140,0,70.91,70.91,0,0,0,.72,10H16a6,6,0,0,0,0,12H240a6,6,0,0,0,0-12ZM70,144a58,58,0,1,1,115.13,10H70.87A58.63,58.63,0,0,1,70,144Zm144,56a6,6,0,0,1-6,6H48a6,6,0,0,1,0-12H208A6,6,0,0,1,214,200ZM74.63,42.69a6,6,0,0,1,10.74-5.37l8,16a6,6,0,0,1-10.74,5.36Zm-56,50.63a6,6,0,0,1,8.05-2.69l16,8a6,6,0,0,1-5.36,10.74l-16-8A6,6,0,0,1,18.63,93.32Zm192,13.36a6,6,0,0,1,2.69-8.05l16-8a6,6,0,1,1,5.36,10.74l-16,8a6,6,0,0,1-8.05-2.69Zm-48-53.36,8-16a6,6,0,0,1,10.74,5.37l-8,16a6,6,0,1,1-10.74-5.36Z"/></symbol>
+<symbol id="i-buhardilla" viewBox="0 0 256 256"><path d="M217.9,110.1l-80-80a14,14,0,0,0-19.8,0l-80,80A13.92,13.92,0,0,0,34,120v96a6,6,0,0,0,6,6H216a6,6,0,0,0,6-6V120A13.92,13.92,0,0,0,217.9,110.1ZM210,210H46V120a2,2,0,0,1,.58-1.42l80-80a2,2,0,0,1,2.84,0l80,80A2,2,0,0,1,210,120Z"/></symbol>
+<symbol id="i-euro" viewBox="0 0 256 256"><path d="M188.47,193.66a6,6,0,0,1-.47,8.48A78,78,0,0,1,58.25,150H40a6,6,0,0,1,0-12H58V118H40a6,6,0,0,1,0-12H58.25A78,78,0,0,1,188,53.86a6,6,0,0,1-8,9A66,66,0,0,0,70.29,106H136a6,6,0,0,1,0,12H70v20h50a6,6,0,0,1,0,12H70.29A66,66,0,0,0,180,193.2,6,6,0,0,1,188.47,193.66Z"/></symbol>
+<symbol id="i-tel" viewBox="0 0 256 256"><path d="M221.59,160.3l-47.24-21.17a14,14,0,0,0-13.28,1.22,4.81,4.81,0,0,0-.56.42l-24.69,21a1.88,1.88,0,0,1-1.68.06c-15.87-7.66-32.31-24-40-39.65a1.91,1.91,0,0,1,0-1.68l21.07-25a6.13,6.13,0,0,0,.42-.58,14,14,0,0,0,1.12-13.27L95.73,34.49a14,14,0,0,0-14.56-8.38A54.24,54.24,0,0,0,34,80c0,78.3,63.7,142,142,142a54.25,54.25,0,0,0,53.89-47.17A14,14,0,0,0,221.59,160.3ZM176,210C104.32,210,46,151.68,46,80A42.23,42.23,0,0,1,82.67,38h.23a2,2,0,0,1,1.84,1.31l21.1,47.11a2,2,0,0,1,0,1.67L84.73,113.15a4.73,4.73,0,0,0-.43.57,14,14,0,0,0-.91,13.73c8.87,18.16,27.17,36.32,45.53,45.19a14,14,0,0,0,13.77-1c.19-.13.38-.27.56-.42l24.68-21a1.92,1.92,0,0,1,1.6-.1l47.25,21.17a2,2,0,0,1,1.21,2A42.24,42.24,0,0,1,176,210Z"/></symbol>
+<symbol id="i-correo" viewBox="0 0 256 256"><path d="M224,50H32a6,6,0,0,0-6,6V192a14,14,0,0,0,14,14H216a14,14,0,0,0,14-14V56A6,6,0,0,0,224,50ZM208.58,62,128,135.86,47.42,62ZM216,194H40a2,2,0,0,1-2-2V69.64l86,78.78a6,6,0,0,0,8.1,0L218,69.64V192A2,2,0,0,1,216,194Z"/></symbol>
+<symbol id="i-mapa" viewBox="0 0 256 256"><path d="M227.69,51.27a6,6,0,0,0-5.15-1.09L160.7,65.64l-62-31a6,6,0,0,0-4.14-.45l-64,16A6,6,0,0,0,26,56V200a6,6,0,0,0,7.46,5.82L95.3,190.36l62,31a6,6,0,0,0,4.14.45l64-16A6,6,0,0,0,230,200V56A6,6,0,0,0,227.69,51.27ZM102,49.71l52,26V206.29l-52-26Zm-64,11,52-13V179.32l-52,13ZM218,195.32l-52,13V76.68l52-13Z"/></symbol>
+<symbol id="i-pin" viewBox="0 0 256 256"><path d="M128,66a38,38,0,1,0,38,38A38,38,0,0,0,128,66Zm0,64a26,26,0,1,1,26-26A26,26,0,0,1,128,130Zm0-112a86.1,86.1,0,0,0-86,86c0,30.91,14.34,63.74,41.47,94.94a252.32,252.32,0,0,0,41.09,38,6,6,0,0,0,6.88,0,252.32,252.32,0,0,0,41.09-38c27.13-31.2,41.47-64,41.47-94.94A86.1,86.1,0,0,0,128,18Zm0,206.51C113,212.93,54,163.62,54,104a74,74,0,0,1,148,0C202,163.62,143,212.93,128,224.51Z"/></symbol>
+<symbol id="i-flecha" viewBox="0 0 256 256"><path d="M220.24,132.24l-72,72a6,6,0,0,1-8.48-8.48L201.51,134H40a6,6,0,0,1,0-12H201.51L139.76,60.24a6,6,0,0,1,8.48-8.48l72,72A6,6,0,0,1,220.24,132.24Z"/></symbol>
+<symbol id="i-abajo" viewBox="0 0 256 256"><path d="M204.24,148.24l-72,72a6,6,0,0,1-8.48,0l-72-72a6,6,0,0,1,8.48-8.48L122,201.51V40a6,6,0,0,1,12,0V201.51l61.76-61.75a6,6,0,0,1,8.48,8.48Z"/></symbol>
+<symbol id="i-fuera" viewBox="0 0 256 256"><path d="M198,64V168a6,6,0,0,1-12,0V78.48L68.24,196.24a6,6,0,0,1-8.48-8.48L177.52,70H88a6,6,0,0,1,0-12H192A6,6,0,0,1,198,64Z"/></symbol>
+<symbol id="i-reloj" viewBox="0 0 256 256"><path d="M128,26A102,102,0,1,0,230,128,102.12,102.12,0,0,0,128,26Zm0,192a90,90,0,1,1,90-90A90.1,90.1,0,0,1,128,218Zm62-90a6,6,0,0,1-6,6H128a6,6,0,0,1-6-6V72a6,6,0,0,1,12,0v50h50A6,6,0,0,1,190,128Z"/></symbol>
+<symbol id="i-calendario" viewBox="0 0 256 256"><path d="M208,34H182V24a6,6,0,0,0-12,0V34H86V24a6,6,0,0,0-12,0V34H48A14,14,0,0,0,34,48V208a14,14,0,0,0,14,14H208a14,14,0,0,0,14-14V48A14,14,0,0,0,208,34ZM48,46H74V56a6,6,0,0,0,12,0V46h84V56a6,6,0,0,0,12,0V46h26a2,2,0,0,1,2,2V82H46V48A2,2,0,0,1,48,46ZM208,210H48a2,2,0,0,1-2-2V94H210V208A2,2,0,0,1,208,210Z"/></symbol>
+<symbol id="i-ok" viewBox="0 0 256 256"><path d="M228.24,76.24l-128,128a6,6,0,0,1-8.48,0l-56-56a6,6,0,0,1,8.48-8.48L96,191.51,219.76,67.76a6,6,0,0,1,8.48,8.48Z"/></symbol>
+<symbol id="i-cerrar" viewBox="0 0 256 256"><path d="M204.24,195.76a6,6,0,1,1-8.48,8.48L128,136.49,60.24,204.24a6,6,0,0,1-8.48-8.48L119.51,128,51.76,60.24a6,6,0,0,1,8.48-8.48L128,119.51l67.76-67.75a6,6,0,0,1,8.48,8.48L136.49,128Z"/></symbol>
+<symbol id="i-facebook" viewBox="0 0 256 256"><path d="M128,26A102,102,0,1,0,230,128,102.12,102.12,0,0,0,128,26Zm6,191.8V150h26a6,6,0,0,0,0-12H134V112a18,18,0,0,1,18-18h16a6,6,0,0,0,0-12H152a30,30,0,0,0-30,30v26H96a6,6,0,0,0,0,12h26v67.8a90,90,0,1,1,12,0Z"/></symbol>
+<symbol id="i-coche" viewBox="0 0 256 256"><path d="M240,106H227.9L199.59,42.31A14,14,0,0,0,186.8,34H69.2a14,14,0,0,0-12.79,8.31L28.1,106H16a6,6,0,0,0,0,12H26v82a14,14,0,0,0,14,14H64a14,14,0,0,0,14-14V182H178v18a14,14,0,0,0,14,14h24a14,14,0,0,0,14-14V118h10a6,6,0,0,0,0-12ZM67.37,47.19A2,2,0,0,1,69.2,46H186.8a2,2,0,0,1,1.83,1.19L214.77,106H41.23ZM218,200a2,2,0,0,1-2,2H192a2,2,0,0,1-2-2V176a6,6,0,0,0-6-6H72a6,6,0,0,0-6,6v24a2,2,0,0,1-2,2H40a2,2,0,0,1-2-2V118H218Z"/></symbol>
+<symbol id="i-pie" viewBox="0 0 256 256"><path d="M152,78a30,30,0,1,0-30-30A30,30,0,0,0,152,78Zm0-48a18,18,0,1,1-18,18A18,18,0,0,1,152,30Zm46,114v88a6,6,0,0,1-12,0V149.81c-26.23-1.73-34.76-14.89-42.35-26.59-3.43-5.3-6.68-10.31-11.5-14.52L117,143.61l38.52,27.51A6,6,0,0,1,158,176v56a6,6,0,0,1-12,0V179.09l-33.92-24.23L77.5,234.39a6,6,0,0,1-11-4.78L124,97.29a6,6,0,0,1,8.25-2.94,38.89,38.89,0,0,1,7.65,5.21c6.15,5.34,10,11.33,13.79,17.13C161.44,128.59,167.54,138,192,138A6,6,0,0,1,198,144ZM72,150a6,6,0,0,0,5.52-3.64l24-56a6,6,0,0,0-3.16-7.88l-28-12a6,6,0,0,0-7.87,3.16l-24,56a6,6,0,0,0,3.15,7.87l28,12A6,6,0,0,0,72,150ZM51.88,128.85l19.27-45,17,7.27-19.27,45Z"/></symbol>
+<symbol id="i-bici" viewBox="0 0 256 256"><path d="M208,114a45.88,45.88,0,0,0-17.8,3.58L162.45,70H192a10,10,0,0,1,10,10,6,6,0,0,0,12,0,22,22,0,0,0-22-22H152a6,6,0,0,0-5.18,9l13.4,23H98.11L81.18,61A6,6,0,0,0,76,58H48a6,6,0,0,0,0,12H72.55l15,25.64L70,119.62a46.22,46.22,0,1,0,9.68,7.09L94.11,107,126.82,163a6,6,0,0,0,5.19,3,5.91,5.91,0,0,0,3-.82,6,6,0,0,0,2.16-8.2l-32.07-55h62.11l12.63,21.66A46,46,0,1,0,208,114ZM82,160a34,34,0,1,1-19.13-30.57l-19.72,27a6,6,0,0,0,9.7,7.08l19.7-27A33.88,33.88,0,0,1,82,160Zm126,34a34,34,0,0,1-22-59.86L202.82,163a6,6,0,0,0,5.19,3,5.91,5.91,0,0,0,3-.82,6,6,0,0,0,2.16-8.2l-16.86-28.91A34,34,0,1,1,208,194Z"/></symbol>
+<symbol id="i-montana" viewBox="0 0 256 256"><path d="M164,78a26,26,0,1,0-26-26A26,26,0,0,0,164,78Zm0-40a14,14,0,1,1-14,14A14,14,0,0,1,164,38Zm89.16,158.94L198.6,104.86a13.9,13.9,0,0,0-12-6.86h0a13.88,13.88,0,0,0-12,6.86l-27.88,47.05-46.56-79a14,14,0,0,0-24.13,0L2.83,197A6,6,0,0,0,8,206H248a6,6,0,0,0,5.16-9.06ZM86.27,79a2,2,0,0,1,3.46,0l25.34,43H60.93ZM18.5,194l35.36-60h68.29l19.3,32.77,0,0,16,27.2Zm152.93,0-17.85-30.29L184.83,111a2,2,0,0,1,1.72-1,1.93,1.93,0,0,1,1.72,1l49.2,83Z"/></symbol>
+<symbol id="i-avion" viewBox="0 0 256 256"><path d="M183,113.65l30.1-28.32.13-.13A30,30,0,0,0,170.8,42.77l-.13.13L142.35,73,58.05,42.35a6,6,0,0,0-6.29,1.39l-24,24A6,6,0,0,0,28.67,77l65.92,43.94L77.52,138H56a6,6,0,0,0-4.24,1.76l-24,24a6,6,0,0,0,2,9.82l37.62,15,15,37.56,0,.12a6,6,0,0,0,7.81,3.27,5.94,5.94,0,0,0,2.07-1.41l23.91-23.91A6,6,0,0,0,118,200V178.48l17.07-17.07L179,227.33a6,6,0,0,0,9.23.91l24-24a6,6,0,0,0,1.39-6.29Zm1.94,100.93L141,148.66a6,6,0,0,0-4.4-2.64l-.59,0a6,6,0,0,0-4.24,1.76l-24,24A6,6,0,0,0,106,176v21.52L90.2,213.32,77.57,181.77a6,6,0,0,0-3.34-3.35L42.68,165.8,58.49,150H80a6,6,0,0,0,4.25-1.76l24-24a6,6,0,0,0-.92-9.23L41.42,71.06,57.54,54.93,142,85.63a6,6,0,0,0,6.42-1.53l31-32.9A18,18,0,0,1,204.8,76.66l-32.9,31a6,6,0,0,0-1.53,6.42l30.7,84.41Z"/></symbol>
+<symbol id="i-ciudad" viewBox="0 0 256 256"><path d="M240,210H222V96a14,14,0,0,0-14-14H142V32a14,14,0,0,0-21.77-11.64l-80,53.33A14,14,0,0,0,34,85.34V210H16a6,6,0,0,0,0,12H240a6,6,0,0,0,0-12ZM208,94a2,2,0,0,1,2,2V210H142V94ZM46,85.34a2,2,0,0,1,.89-1.66l80-53.34A2,2,0,0,1,130,32V210H46ZM110,112v16a6,6,0,0,1-12,0V112a6,6,0,0,1,12,0Zm-32,0v16a6,6,0,0,1-12,0V112a6,6,0,0,1,12,0Zm0,56v16a6,6,0,0,1-12,0V168a6,6,0,0,1,12,0Zm32,0v16a6,6,0,0,1-12,0V168a6,6,0,0,1,12,0Z"/></symbol>
+<symbol id="i-parque" viewBox="0 0 256 256"><path d="M228.74,188.32,180.27,126H208a6,6,0,0,0,4.76-9.66l-80-104a6,6,0,0,0-9.52,0l-80,104A6,6,0,0,0,48,126H75.73L27.26,188.32A6,6,0,0,0,32,198h90v42a6,6,0,0,0,12,0V198h90a6,6,0,0,0,4.74-9.68ZM44.27,186l48.47-62.32A6,6,0,0,0,88,114H60.19L128,25.84,195.81,114H168a6,6,0,0,0-4.74,9.68L211.73,186Z"/></symbol>
+<symbol id="i-museo" viewBox="0 0 256 256"><path d="M24,102H50v68H32a6,6,0,0,0,0,12H224a6,6,0,0,0,0-12H206V102h26a6,6,0,0,0,3.14-11.11l-104-64a6,6,0,0,0-6.28,0l-104,64A6,6,0,0,0,24,102Zm38,0H98v68H62Zm84,0v68H110V102Zm48,68H158V102h36ZM128,39l82.8,51H45.2ZM246,208a6,6,0,0,1-6,6H16a6,6,0,0,1,0-12H240A6,6,0,0,1,246,208Z"/></symbol>
+<symbol id="i-info" viewBox="0 0 256 256"><path d="M142,176a6,6,0,0,1-6,6,14,14,0,0,1-14-14V128a2,2,0,0,0-2-2,6,6,0,0,1,0-12,14,14,0,0,1,14,14v40a2,2,0,0,0,2,2A6,6,0,0,1,142,176ZM124,94a10,10,0,1,0-10-10A10,10,0,0,0,124,94Zm106,34A102,102,0,1,1,128,26,102.12,102.12,0,0,1,230,128Zm-12,0a90,90,0,1,0-90,90A90.1,90.1,0,0,0,218,128Z"/></symbol>
+<symbol id="i-llave" viewBox="0 0 256 256"><path d="M215.15,40.85A78,78,0,0,0,86.2,121.31l-56.1,56.1a13.94,13.94,0,0,0-4.1,9.9V216a14,14,0,0,0,14,14H72a6,6,0,0,0,6-6V206H96a6,6,0,0,0,6-6V182h18a6,6,0,0,0,4.24-1.76l10.45-10.44A77.59,77.59,0,0,0,160,174h.1A78,78,0,0,0,215.15,40.85ZM226,98.16c-1.12,35.16-30.67,63.8-65.88,63.84a65.93,65.93,0,0,1-24.51-4.67,6,6,0,0,0-6.64,1.26L117.51,170H96a6,6,0,0,0-6,6v18H72a6,6,0,0,0-6,6v18H40a2,2,0,0,1-2-2V187.31a2,2,0,0,1,.58-1.41l58.83-58.83a6,6,0,0,0,1.26-6.64A65.61,65.61,0,0,1,94,95.92C94,60.71,122.68,31.16,157.83,30A66,66,0,0,1,226,98.16ZM190,76a10,10,0,1,1-10-10A10,10,0,0,1,190,76Z"/></symbol>
+<symbol id="i-lago" viewBox="0 0 256 256"><path d="M172.53,49.06a251.42,251.42,0,0,0-41.09-38,6,6,0,0,0-6.88,0,251.42,251.42,0,0,0-41.09,38C56.34,80.26,42,113.09,42,144a86,86,0,0,0,172,0C214,113.09,199.66,80.26,172.53,49.06ZM128,218a74.09,74.09,0,0,1-74-74c0-59.62,59-108.93,74-120.51C143,35.07,202,84.38,202,144A74.09,74.09,0,0,1,128,218Z"/></symbol>
+<symbol id="i-mas" viewBox="0 0 256 256"><path d="M222,128a6,6,0,0,1-6,6H134v82a6,6,0,0,1-12,0V134H40a6,6,0,0,1,0-12h82V40a6,6,0,0,1,12,0v82h82A6,6,0,0,1,222,128Z"/></symbol>
+<symbol id="i-menos" viewBox="0 0 256 256"><path d="M222,128a6,6,0,0,1-6,6H40a6,6,0,0,1,0-12H216A6,6,0,0,1,222,128Z"/></symbol>
+<symbol id="i-camino" viewBox="0 0 256 256"><path d="M200,170a30.05,30.05,0,0,0-29.4,24H72a34,34,0,0,1,0-68h96a38,38,0,0,0,0-76H72a6,6,0,0,0,0,12h96a26,26,0,0,1,0,52H72a46,46,0,0,0,0,92h98.6A30,30,0,1,0,200,170Zm0,48a18,18,0,1,1,18-18A18,18,0,0,1,200,218Z"/></symbol>
+</svg>
+<!-- ============ cabecera fija: el nombre, la navegación y «Ver fechas». Toma el color de la sección que tiene debajo
+     (cobalto en la portada, piedra en el resto, noche sobre el 3D) ============ -->
+<header class="cab" id="cab">
+  <div class="cab__in">
+    <a class="marca" href="./" aria-label="Lagos de Saliencia, a la portada"><span class="marca__nombre">Lagos de Saliencia</span></a>
+    <nav class="cab__nav" aria-label="Principal">
+      <a href="#apartamentos">Apartamentos</a>
+      <a href="#comparten">La casa</a>
+      <a href="#lugar">A los lagos</a>
+      <a href="#cerca">Desde la casa</a>
+      <a href="#contacto">Cómo llegar</a>
+    </nav>
+    <a class="btn btn--acento cab__reservar" href="#reservar">Ver fechas</a>
+    <button class="cab__menu" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu-movil"><span class="vh">Menú</span><i></i><i></i></button>
+  </div>
+  <div class="menu-movil" id="menu-movil" aria-hidden="true">
+    <nav aria-label="Menú">
+      <a href="#casa">La casa</a>
+      <a href="#apartamentos">Los cinco apartamentos</a>
+      <a href="#comparten">Lo que comparten</a>
+      <a href="#lugar">De casa a los lagos</a>
+      <a href="#cerca">Desde la casa</a>
+      <a href="#reservar">Ver fechas</a>
+      <a href="#contacto">Cómo llegar</a>
+    </nav>
+    <p class="menu-movil__tel"><a class="cifra" href="tel:+34660615002">660 615 002</a><a href="mailto:lagosdesaliencia@gmail.com">lagosdesaliencia@gmail.com</a></p>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <!-- Portada, «La casa» y los apartamentos van en un mismo envoltorio: la capa del muestrario (js/portada.js) es
+       pegajosa dentro de él y lo acompaña hasta el último apartamento. -->
+  <div class="color" id="color">
+
+    <!-- 1. PORTADA «Cada uno, su color»: sobre el azul cobalto de la fachada, las cinco bandas de sus apartamentos.
+         Sin JS o con movimiento reducido: cinco enlaces quietos. Con JS: la banda que tienes debajo se abre en la ficha. -->
+    <section class="portada cobalto" id="inicio" aria-labelledby="t-portada">
+      <div class="portada__in">
+        <div class="portada__texto">
+          <h1 class="portada__tit" id="t-portada"><span>Lagos de</span> <span>Saliencia</span></h1>
+          <p class="portada__sub">Somiedo · 3 llaves · cinco apartamentos, cada uno de su color.</p>
+          <p class="portada__acc"><a class="btn btn--blanco" href="#reservar">Ver fechas</a></p>
+        </div>
+        <div class="portada__bandas" data-modulo="portada">
+          <ol class="bandas" aria-label="Los cinco apartamentos">
+          <li class="banda" data-apto="amarillo" data-color="amarillo" data-rayas>
+            <a class="banda__enlace" href="#apto-amarillo">
+              <span class="banda__eti"><b class="banda__nombre">Amarillo</b><span class="banda__dato cifra">2 personas · 100 €</span></span>
+            </a>
+            <template class="banda__plantilla">
+              <div class="banda__ficha" id="ficha-amarillo">
+                <div class="banda__in">
+                  <figure class="ventana"><picture data-foto="amarillo-dormitorio-grande"><source type="image/webp" srcset="img/fotos/amarillo-dormitorio-grande-800.webp 800w, img/fotos/amarillo-dormitorio-grande-1182.webp 1182w" sizes="(max-width: 760px) 84vw, 420px"><img src="img/fotos/amarillo-dormitorio-grande-800.jpg" srcset="img/fotos/amarillo-dormitorio-grande-800.jpg 800w, img/fotos/amarillo-dormitorio-grande-1182.jpg 1182w" sizes="(max-width: 760px) 84vw, 420px" width="1182" height="665" loading="eager" alt="Dormitorio del Amarillo: pared de mostaza, piedra vista encima del cabecero, colcha blanca con manta de punto y la ventana de contraventanas de madera" decoding="async" style="--nat:1182px;--nat-alto:665px;--ar:1.7774"></picture></figure>
+                  <div class="banda__datos">
+                    <p class="banda__tit">Amarillo</p>
+                    <dl class="banda__cifras"><div><dt>Personas</dt><dd class="cifra">2</dd></div><div><dt>Dormitorio</dt><dd class="cifra">1</dd></div><div><dt>Camas</dt><dd class="cifra">2</dd></div><div><dt>€ la noche</dt><dd class="cifra">100</dd></div></dl>
+                    <p class="banda__acc"><a class="btn btn--apto" href="#apto-amarillo">Ver el apartamento</a><a class="btn btn--linea-apto" href="#reservar" data-reservar="amarillo">Ver fechas<span class="vh"> del Amarillo</span></a></p>
+                  </div>
+                </div>
+              </div>
+            </template>
+          </li>
+          <li class="banda" data-apto="naranja" data-color="naranja">
+            <a class="banda__enlace" href="#apto-naranja">
+              <span class="banda__eti"><b class="banda__nombre">Naranja</b><span class="banda__dato cifra">4 personas · 140 €</span></span>
+            </a>
+            <template class="banda__plantilla">
+              <div class="banda__ficha" id="ficha-naranja">
+                <div class="banda__in">
+                  <figure class="ventana"><picture data-foto="naranja-dormitorio-grande"><source type="image/webp" srcset="img/fotos/naranja-dormitorio-grande-800.webp 800w, img/fotos/naranja-dormitorio-grande-1187.webp 1187w" sizes="(max-width: 760px) 84vw, 420px"><img src="img/fotos/naranja-dormitorio-grande-800.jpg" srcset="img/fotos/naranja-dormitorio-grande-800.jpg 800w, img/fotos/naranja-dormitorio-grande-1187.jpg 1187w" sizes="(max-width: 760px) 84vw, 420px" width="1187" height="662" loading="eager" alt="Dormitorio de matrimonio del Naranja: pared naranja, cabecero de forja y la ventana de madera" decoding="async" style="--nat:1187px;--nat-alto:662px;--ar:1.7931"></picture></figure>
+                  <div class="banda__datos">
+                    <p class="banda__tit">Naranja</p>
+                    <dl class="banda__cifras"><div><dt>Personas</dt><dd class="cifra">4</dd></div><div><dt>Dormitorios</dt><dd class="cifra">2</dd></div><div><dt>Camas</dt><dd class="cifra">3</dd></div><div><dt>€ la noche</dt><dd class="cifra">140</dd></div></dl>
+                    <p class="banda__acc"><a class="btn btn--apto" href="#apto-naranja">Ver el apartamento</a><a class="btn btn--linea-apto" href="#reservar" data-reservar="naranja">Ver fechas<span class="vh"> del Naranja</span></a></p>
+                  </div>
+                </div>
+              </div>
+            </template>
+          </li>
+          <li class="banda" data-apto="azul" data-color="azul-apto" data-rayas>
+            <a class="banda__enlace" href="#apto-azul">
+              <span class="banda__eti"><b class="banda__nombre">Azul</b><span class="banda__dato cifra">4 personas · 140 €</span></span>
+            </a>
+            <template class="banda__plantilla">
+              <div class="banda__ficha" id="ficha-azul">
+                <div class="banda__in">
+                  <figure class="ventana"><picture data-foto="azul-salon-grande"><source type="image/webp" srcset="img/fotos/azul-salon-grande-800.webp 800w, img/fotos/azul-salon-grande-1182.webp 1182w" sizes="(max-width: 760px) 84vw, 420px"><img src="img/fotos/azul-salon-grande-800.jpg" srcset="img/fotos/azul-salon-grande-800.jpg 800w, img/fotos/azul-salon-grande-1182.jpg 1182w" sizes="(max-width: 760px) 84vw, 420px" width="1182" height="665" loading="eager" alt="Salón del Azul: pared de rayas azules y blancas, sofá, butaca de mimbre, mesa y la cocina a la derecha" decoding="async" style="--nat:1182px;--nat-alto:665px;--ar:1.7774"></picture></figure>
+                  <div class="banda__datos">
+                    <p class="banda__tit">Azul</p>
+                    <dl class="banda__cifras"><div><dt>Personas</dt><dd class="cifra">4</dd></div><div><dt>Dormitorios</dt><dd class="cifra">2</dd></div><div><dt>Camas</dt><dd class="cifra">2</dd></div><div><dt>€ la noche</dt><dd class="cifra">140</dd></div></dl>
+                    <p class="banda__acc"><a class="btn btn--apto" href="#apto-azul">Ver el apartamento</a><a class="btn btn--linea-apto" href="#reservar" data-reservar="azul">Ver fechas<span class="vh"> del Azul</span></a></p>
+                  </div>
+                </div>
+              </div>
+            </template>
+          </li>
+          <li class="banda" data-apto="rojo" data-color="rojo" data-rayas data-buhardilla>
+            <a class="banda__enlace" href="#apto-rojo">
+              <span class="banda__eti"><b class="banda__nombre">Rojo</b><span class="banda__dato cifra">2 personas · 100 €</span></span>
+            </a>
+            <template class="banda__plantilla">
+              <div class="banda__ficha" id="ficha-rojo">
+                <div class="banda__in">
+                  <figure class="ventana"><picture data-foto="rojo-salon"><source type="image/webp" srcset="img/fotos/rojo-salon-500.webp 500w" sizes="(max-width: 760px) 84vw, 420px"><img src="img/fotos/rojo-salon-500.jpg" srcset="img/fotos/rojo-salon-500.jpg 500w" sizes="(max-width: 760px) 84vw, 420px" width="500" height="281" loading="eager" alt="Salón abuhardillado del Rojo: rayas rojas y blancas, vigas de madera, sofá y butaca de mimbre" decoding="async" style="--nat:500px;--nat-alto:281px;--ar:1.7794"></picture></figure>
+                  <div class="banda__datos">
+                    <p class="banda__tit">Rojo <span class="banda__tipo">abuhardillado</span></p>
+                    <dl class="banda__cifras"><div><dt>Personas</dt><dd class="cifra">2</dd></div><div><dt>Dormitorio</dt><dd class="cifra">1</dd></div><div><dt>Cama</dt><dd class="cifra">1</dd></div><div><dt>€ la noche</dt><dd class="cifra">100</dd></div></dl>
+                    <p class="banda__acc"><a class="btn btn--apto" href="#apto-rojo">Ver el apartamento</a><a class="btn btn--linea-apto" href="#reservar" data-reservar="rojo">Ver fechas<span class="vh"> del Rojo</span></a></p>
+                  </div>
+                </div>
+              </div>
+            </template>
+          </li>
+          <li class="banda" data-apto="naranja-buhardilla" data-color="naranja-buhardilla" data-rayas data-buhardilla>
+            <a class="banda__enlace" href="#apto-naranja-buhardilla">
+              <span class="banda__eti"><b class="banda__nombre">Naranja abuhardillado</b><span class="banda__dato cifra">4 personas · 140 €</span></span>
+            </a>
+            <template class="banda__plantilla">
+              <div class="banda__ficha" id="ficha-naranja-buhardilla">
+                <div class="banda__in">
+                  <figure class="ventana"><picture data-foto="naranja-buhardilla-dormitorio"><source type="image/webp" srcset="img/fotos/naranja-buhardilla-dormitorio-500.webp 500w" sizes="(max-width: 760px) 84vw, 420px"><img src="img/fotos/naranja-buhardilla-dormitorio-500.jpg" srcset="img/fotos/naranja-buhardilla-dormitorio-500.jpg 500w" sizes="(max-width: 760px) 84vw, 420px" width="500" height="281" loading="eager" alt="Dormitorio del Naranja abuhardillado con la pared de rayas naranjas y blancas y la ventana en el tejado" decoding="async" style="--nat:500px;--nat-alto:281px;--ar:1.7794"></picture></figure>
+                  <div class="banda__datos">
+                    <p class="banda__tit">Naranja abuhardillado <span class="banda__tipo">abuhardillado</span></p>
+                    <dl class="banda__cifras"><div><dt>Personas</dt><dd class="cifra">4</dd></div><div><dt>Dormitorios</dt><dd class="cifra">2</dd></div><div><dt>Camas</dt><dd class="cifra">3</dd></div><div><dt>€ la noche</dt><dd class="cifra">140</dd></div></dl>
+                    <p class="banda__acc"><a class="btn btn--apto" href="#apto-naranja-buhardilla">Ver el apartamento</a><a class="btn btn--linea-apto" href="#reservar" data-reservar="naranja-buhardilla">Ver fechas<span class="vh"> del Naranja abuhardillado</span></a></p>
+                  </div>
+                </div>
+              </div>
+            </template>
+          </li>
+          </ol>
+          <p class="bandas__ayuda" id="bandas-ayuda" hidden>Pasa por encima o toca una banda para abrir su apartamento.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. LA CASA: encima del azul aparece la casa -->
+    <section class="casa cobalto" id="casa" aria-labelledby="t-casa">
+      <div class="env casa__in">
+        <div class="casa__fotos">
+          <figure class="casa__verano"><picture data-foto="fachada-verano"><source type="image/webp" srcset="img/fotos/fachada-verano-720.webp 720w" sizes="(max-width: 760px) 92vw, 560px"><img src="img/fotos/fachada-verano-720.jpg" srcset="img/fotos/fachada-verano-720.jpg 720w" sizes="(max-width: 760px) 92vw, 560px" width="720" height="720" alt="La casa en verano: planta baja de piedra con la puerta de madera, la galería de madera acristalada encima, el cuerpo de la izquierda pintado de azul cobalto y tres buhardillas en el tejado, con la ladera verde detrás" loading="lazy" decoding="async" style="--nat:720px;--nat-alto:720px;--ar:1.0000"></picture></figure>
+          <figure class="casa__nieve"><picture data-foto="fachada-nieve"><source type="image/webp" srcset="img/fotos/fachada-nieve-708.webp 708w" sizes="(max-width: 760px) 70vw, 360px"><img src="img/fotos/fachada-nieve-708.jpg" srcset="img/fotos/fachada-nieve-708.jpg 708w" sizes="(max-width: 760px) 70vw, 360px" width="708" height="449" alt="La misma fachada en invierno, con nieve en el tejado y en las peñas de detrás" loading="lazy" decoding="async" style="--nat:708px;--nat-alto:449px;--ar:1.5768"></picture><figcaption>En invierno.</figcaption></figure>
+        </div>
+        <div class="casa__texto">
+          <h2 class="sec-tit" id="t-casa">Una casa de piedra con el cuerpo azul</h2>
+          <p class="casa__frase">En la plaza de Saliencia, con la peña detrás: planta baja de piedra, una galería de madera acristalada encima, el cuerpo de la izquierda pintado de azul de arriba abajo y tres buhardillas. Al lado, el hórreo.</p>
+          <dl class="casa__datos">
+            <div><dt>Categoría</dt><dd><b class="cifra">3</b> llaves<small>la máxima de los apartamentos rurales de Asturias</small></dd></div>
+            <div><dt>Abierta</dt><dd><b>Todo el año</b><small>verano verde, invierno con nieve</small></dd></div>
+            <div><dt>Dónde</dt><dd><b>Parque Natural de Somiedo</b><small>Reserva de la Biosfera</small></dd></div>
+          </dl>
+          <ul class="casa__mat" aria-label="Los materiales de la casa">
+            <li class="mat mat--piedra"><i aria-hidden="true"></i><b>Piedra</b><span>la planta baja, de sillarejo gris</span></li>
+            <li class="mat mat--madera"><i aria-hidden="true"></i><b>Madera</b><span>la galería acristalada del primer piso</span></li>
+            <li class="mat mat--cobalto"><i aria-hidden="true"></i><b>Azul cobalto</b><span>el cuerpo de la izquierda, de arriba abajo</span></li>
+            <li class="mat mat--teja"><i aria-hidden="true"></i><b>Teja</b><span>el tejado, con tres buhardillas</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. LOS CINCO APARTAMENTOS, con su muestrario de índice -->
+    <section class="aptos" id="apartamentos" aria-labelledby="t-aptos">
+      <div class="env aptos__cab">
+        <h2 class="sec-tit" id="t-aptos">Cinco apartamentos, cada uno de su color</h2>
+        <p class="sec-sub">Dos para dos personas y tres para cuatro, todos con chimenea y cocina. Pasa la vista por los colores o elige uno.</p>
+      </div>
+      <nav class="indice" aria-label="Ir a un apartamento"><ol><li><a class="indice__chip" href="#apto-amarillo" data-ir-apto="amarillo" data-color="amarillo" data-rayas><i aria-hidden="true"></i><span>Amarillo</span></a></li><li><a class="indice__chip" href="#apto-naranja" data-ir-apto="naranja" data-color="naranja"><i aria-hidden="true"></i><span>Naranja</span></a></li><li><a class="indice__chip" href="#apto-azul" data-ir-apto="azul" data-color="azul-apto" data-rayas><i aria-hidden="true"></i><span>Azul</span></a></li><li><a class="indice__chip" href="#apto-rojo" data-ir-apto="rojo" data-color="rojo" data-rayas data-buhardilla><i aria-hidden="true"></i><span>Rojo</span></a></li><li><a class="indice__chip" href="#apto-naranja-buhardilla" data-ir-apto="naranja-buhardilla" data-color="naranja-buhardilla" data-rayas data-buhardilla><i aria-hidden="true"></i><span>Naranja abuhardillado</span></a></li></ol></nav>
+        <article class="apto apto--izquierda" id="apto-amarillo" data-apto="amarillo" data-color="amarillo" data-rayas aria-labelledby="t-amarillo">
+          <div class="apto__pared" aria-hidden="true"></div>
+          <div class="apto__in env">
+            <header class="apto__cab">
+              <h3 class="apto__nombre" id="t-amarillo">Amarillo</h3>
+              
+              <p class="apto__texto">Una habitación con dos camas, salón y cocina, en amarillo: paredes de mostaza, una con rayas amarillas y blancas, y piedra vista sobre la cama.</p>
+            </header>
+            <figure class="apto__foto"><button type="button" data-visor="amarillo-dormitorio-grande" data-apto="amarillo"><picture data-foto="amarillo-dormitorio-grande"><source type="image/webp" srcset="img/fotos/amarillo-dormitorio-grande-800.webp 800w, img/fotos/amarillo-dormitorio-grande-1182.webp 1182w" sizes="(max-width: 760px) 92vw, 760px"><img src="img/fotos/amarillo-dormitorio-grande-800.jpg" srcset="img/fotos/amarillo-dormitorio-grande-800.jpg 800w, img/fotos/amarillo-dormitorio-grande-1182.jpg 1182w" sizes="(max-width: 760px) 92vw, 760px" width="1182" height="665" alt="Dormitorio del Amarillo: pared de mostaza, piedra vista encima del cabecero, colcha blanca con manta de punto y la ventana de contraventanas de madera" loading="lazy" decoding="async" style="--nat:1182px;--nat-alto:665px;--ar:1.7774"></picture><span class="vh">Ver las fotos del Amarillo</span></button></figure>
+            <dl class="apto__cifras"><div><dt><svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-personas" width="20" height="20"/></svg>Personas</dt><dd class="cifra">2</dd></div><div><dt><svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-puerta" width="20" height="20"/></svg>Dormitorio</dt><dd class="cifra">1</dd></div><div><dt><svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-cama" width="20" height="20"/></svg>Camas</dt><dd class="cifra">2</dd></div><div><dt><svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-euro" width="20" height="20"/></svg>€ la noche</dt><dd class="cifra">100</dd></div></dl>
+            <div class="apto__camas">
+              <ul class="apto__lista"><li><b>Dormitorio</b><span>dos camas en la misma habitación</span></li><li><b>Además</b><span>Dormitorio, salón y cocina, baño con ducha y chimenea</span></li></ul>
+              <p class="apto__precio">Precio por noche de su web: el definitivo, en Booking.</p>
+              <p class="apto__acc"><a class="btn btn--apto" href="https://www.booking.com/hotel/es/apartamentos-lagos-de-saliencia.es.html#room_242608004" target="_blank" rel="noopener">Reservar este en Booking<span class="vh"> (Booking, se abre en otra pestaña)</span></a><a class="btn btn--linea-apto" href="#reservar" data-reservar="amarillo">Ver fechas<span class="vh"> del Amarillo</span></a></p>
+            </div>
+          <div class="galeria">
+            <div class="galeria__indice" role="group" aria-label="Fotos del Amarillo por estancias"><button type="button" class="galeria__ir" data-ir="amarillo-dormitorio">Dormitorios <span class="cifra">3</span></button><button type="button" class="galeria__ir" data-ir="amarillo-salon">Salón <span class="cifra">2</span></button><button type="button" class="galeria__ir" data-ir="amarillo-cocina">Cocina <span class="cifra">1</span></button></div>
+            <ol class="galeria__tira" aria-label="Fotos del Amarillo"><li class="galeria__foto" id="g-amarillo-dormitorio" data-estancia="amarillo-dormitorio"><button type="button" data-visor="amarillo-dormitorio-ta" data-apto="amarillo"><picture data-foto="amarillo-dormitorio-ta"><source type="image/webp" srcset="img/fotos/amarillo-dormitorio-ta-708.webp 708w" sizes="442px"><img src="img/fotos/amarillo-dormitorio-ta-708.jpg" srcset="img/fotos/amarillo-dormitorio-ta-708.jpg 708w" sizes="442px" width="708" height="449" alt="El dormitorio del Amarillo visto desde la puerta, con la ventana abierta al verde" loading="lazy" decoding="async" style="--nat:708px;--nat-alto:449px;--ar:1.5768"></picture><span class="vh">Ver más grande</span></button></li><li class="galeria__foto" data-estancia="amarillo-dormitorio"><button type="button" data-visor="amarillo-dormitorio-2" data-apto="amarillo"><picture data-foto="amarillo-dormitorio-2"><source type="image/webp" srcset="img/fotos/amarillo-dormitorio-2-500.webp 500w" sizes="498px"><img src="img/fotos/amarillo-dormitorio-2-500.jpg" srcset="img/fotos/amarillo-dormitorio-2-500.jpg 500w" sizes="498px" width="500" height="281" alt="La cama del Amarillo junto a la pared de rayas amarillas y blancas" loading="lazy" decoding="async" style="--nat:500px;--nat-alto:281px;--ar:1.7794"></picture><span class="vh">Ver más grande</span></button></li><li class="galeria__foto" data-estancia="amarillo-dormitorio"><button type="button" data-visor="amarillo-dormitorio-3" data-apto="amarillo"><picture data-foto="amarillo-dormitorio-3"><source type="image/webp" srcset="img/fotos/amarillo-dormitorio-3-500.webp 500w" sizes="498px"><img src="img/fotos/amarillo-dormitorio-3-500.jpg" srcset="img/fotos/amarillo-dormitorio-3-500.jpg 500w" sizes="498px" width="500" height="281" alt="Dormitorio del Amarillo con el armario de madera al lado de la cama" loading="lazy" decoding="async" style="--nat:500px;--nat-alto:281px;--ar:1.7794"></picture><span class="vh">Ver más grande</span></button></li><li class="galeria__foto" id="g-amarillo-salon" data-estancia="amarillo-salon"><button type="button" data-visor="amarillo-salon" data-apto="amarillo"><picture data-foto="amarillo-salon"><source type="image/webp" srcset="img/fotos/amarillo-salon-500.webp 500w" sizes="498px"><img src="img/fotos/amarillo-salon-500.jpg" srcset="img/fotos/amarillo-salon-500.jpg 500w" sizes="498px" width="500" height="281" alt="Salón del Amarillo: sofá gris, butaca de mimbre y la chimenea negra delante de la pared de piedra" loading="lazy" decoding="async" style="--nat:500px;--nat-alto:281px;--ar:1.7794"></picture><span class="vh">Ver más grande</span></button></li><li class="galeria__foto" data-estancia="amarillo-salon"><button type="button" data-visor="amarillo-salon-cocina" data-apto="amarillo"><picture data-foto="amarillo-salon-cocina"><source type="image/webp" srcset="img/fotos/amarillo-salon-cocina-500.webp 500w" sizes="498px"><img src="img/fotos/amarillo-salon-cocina-500.jpg" srcset="img/fotos/amarillo-salon-cocina-500.jpg 500w" sizes="498px" width="500" height="281" alt="El salón del Amarillo con la cocina al fondo" loading="lazy" decoding="async" style="--nat:500px;--nat-alto:281px;--ar:1.7794"></picture><span class="vh">Ver más grande</span></button></li><li class="galeria__foto" id="g-amarillo-cocina" data-estancia="amarillo-cocina"><button type="button" data-visor="amarillo-cocina" data-apto="amarillo"><picture data-foto="amarillo-cocina"><source type="image/webp" srcset="img/fotos/amarillo-cocina-708.webp 708w" sizes="442px"><img src="img/fotos/amarillo-cocina-708.jpg" srcset="img/fotos/amarillo-cocina-708.jpg 708w" sizes="442px" width="708" height="449" alt="La cocina del Amarillo: azulejo amarillo, placa, microondas y lavadora" loading="lazy" decoding="async" style="--nat:708px;--nat-alto:449px;--ar:1.5768"></picture><span class="vh">Ver más grande</span></button></li></ol>
+          </div>
+          </div>
+        </article>
+        <article class="apto apto--derecha" id="apto-naranja" data-apto="naranja" data-color="naranja" aria-labelledby="t-naranja">
+          <div class="apto__pared" aria-hidden="true"></div>
+          <div class="apto__in env">
+            <header class="apto__cab">
+              <h3 class="apto__nombre" id="t-naranja">Naranja</h3>
+              
+              <p class="apto__texto">Dos habitaciones, una con cama de matrimonio y otra con dos individuales, salón y cocina, en naranja con piedra vista.</p>
+            </header>
+            <figure class="apto__foto"><button type="button" data-visor="naranja-dormitorio-grande" data-apto="naranja"><picture data-foto="naranja-dormitorio-grande"><source type="image/webp" srcset="img/fotos/naranja-dormitorio-grande-800.webp 800w, img/fotos/naranja-dormitorio-grande-1187.webp 1187w" sizes="(max-width: 760px) 92vw, 760px"><img src="img/fotos/naranja-dormitorio-grande-800.jpg" srcset="img/fotos/naranja-dormitorio-grande-800.jpg 800w, img/fotos/naranja-dormitorio-grande-1187.jpg 1187w" sizes="(max-width: 760px) 92vw, 760px" width="1187" height="662" alt="Dormitorio de matrimonio del Naranja: pared naranja, cabecero de forja y la ventana de madera" loading="lazy" decoding="async" style="--nat:1187px;--nat-alto:662px;--ar:1.7931"></picture><span class="vh">Ver las fotos del Naranja</span></button></figure>
+            <dl class="apto__cifras"><div><dt><svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-personas" width="20" height="20"/></svg>Personas</dt><dd class="cifra">4</dd></div><div><dt><svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-puerta" width="20" height="20"/></svg>Dormitorios</dt><dd class="cifra">2</dd></div><div><dt><svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-cama" width="20" height="20"/></svg>Camas</dt><dd class="cifra">3</dd></div><div><dt><svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-euro" width="20" height="20"/></svg>€ la noche</dt><dd class="cifra">140</dd></div></dl>
+            <div class="apto__camas">
+              <ul class="apto__lista"><li><b>Dormitorio 1</b><span>una cama de matrimonio</span></li><li><b>Dormitorio 2</b><span>dos camas individuales</span></li><li><b>Además</b><span>Dos dormitorios, salón y cocina, baño con ducha y chimenea</span></li></ul>
+              <p class="apto__precio">Precio por noche de su web: el definitivo, en Booking.</p>
+              <p class="apto__acc"><a class="btn btn--apto" href="https://www.booking.com/hotel/es/apartamentos-lagos-de-saliencia.es.html#room_242608005" target="_blank" rel="noopener">Reservar este en Booking<span class="vh"> (Booking, se abre en otra pestaña)</span></a><a class="btn btn--linea-apto" href="#reservar" data-reservar="naranja">Ver fechas<span class="vh"> del Naranja</span></a></p>
+            </div>
+          <div class="galeria">
+            <div class="galeria__indice" role="group" aria-label="Fotos del Naranja por estancias"><button type="button" class="galeria__ir" data-ir="naranja-dormitorio">Dormitorios <span class="cifra">2</span></button><button type="button" class="galeria__ir" data-ir="naranja-salon">Salón <span class="cifra">1</span></button><button type="button" class="galeria__ir" data-ir="naranja-cocina">Cocina <span class="cifra">1</span></button></div>
+            <ol class="galeria__tira" aria-label="Fotos del Naranja"><li class="galeria__foto" id="g-naranja-dormitorio" data-estancia="naranja-dormitorio"><button type="button" data-visor="naranja-dormitorio-2" data-apto="naranja"><picture data-foto="naranja-dormitorio-2"><source type="image/webp" srcset="img/fotos/naranja-dormitorio-2-500.webp 500w" sizes="498px"><img src="img/fotos/naranja-dormitorio-2-500.jpg" srcset="img/fotos/naranja-dormitorio-2-500.jpg 500w" sizes="498px" width="500" height="281" alt="La cama de matrimonio del Naranja con el armario de madera" loading="lazy" decoding="async" style="--nat:500px;--nat-alto:281px;--ar:1.7794"></picture><span class="vh">Ver más grande</span></button></li><li class="galeria__foto" data-estancia="naranja-dormitorio"><button type="button" data-visor="naranja-dormitorio-3" data-apto="naranja"><picture data-foto="naranja-dormitorio-3"><source type="image/webp" srcset="img/fotos/naranja-dormitorio-3-500.webp 500w" sizes="498px"><img src="img/fotos/naranja-dormitorio-3-500.jpg" srcset="img/fotos/naranja-dormitorio-3-500.jpg 500w" sizes="498px" width="500" height="281" alt="La habitación de las dos camas individuales del Naranja" loading="lazy" decoding="async" style="--nat:500px;--nat-alto:281px;--ar:1.7794"></picture><span class="vh">Ver más grande</span></button></li><li class="galeria__foto" id="g-naranja-salon" data-estancia="naranja-salon"><button type="button" data-visor="naranja-salon" data-apto="naranja"><picture data-foto="naranja-salon"><source type="image/webp" srcset="img/fotos/naranja-salon-500.webp 500w" sizes="498px"><img src="img/fotos/naranja-salon-500.jpg" srcset="img/fotos/naranja-salon-500.jpg 500w" sizes="498px" width="500" height="281" alt="Salón del Naranja: mesa de madera, chimenea negra, sofá y una cortina larga" loading="lazy" decoding="async" style="--nat:500px;--nat-alto:281px;--ar:1.7794"></picture><span class="vh">Ver más grande</span></button></li><li class="galeria__foto" id="g-naranja-cocina" data-estancia="naranja-cocina"><button type="button" data-visor="naranja-cocina" data-apto="naranja"><picture data-foto="naranja-cocina"><source type="image/webp" srcset="img/fotos/naranja-cocina-500.webp 500w" sizes="498px"><img src="img/fotos/naranja-cocina-500.jpg" srcset="img/fotos/naranja-cocina-500.jpg 500w" sizes="498px" width="500" height="281" alt="La cocina del Naranja, blanca, con la mesa de madera y la pared de rayas naranjas y blancas" loading="lazy" decoding="async" style="--nat:500px;--nat-alto:281px;--ar:1.7794"></picture><span class="vh">Ver más grande</span></button></li></ol>
+          </div>
+          </div>
+        </article>
+        <article class="apto apto--izquierda" id="apto-azul" data-apto="azul" data-color="azul-apto" data-rayas aria-labelledby="t-azul">
+          <div class="apto__pared" aria-hidden="true"></div>
+          <div class="apto__in env">
+            <header class="apto__cab">
+              <h3 class="apto__nombre" id="t-azul">Azul</h3>
+              
+              <p class="apto__texto">Dos habitaciones con cama de matrimonio y un salón con cocina abierta, en azul: el salón a rayas azules y blancas.</p>
+            </header>
+            <figure class="apto__foto"><button type="button" data-visor="azul-salon-grande" data-apto="azul"><picture data-foto="azul-salon-grande"><source type="image/webp" srcset="img/fotos/azul-salon-grande-800.webp 800w, img/fotos/azul-salon-grande-1182.webp 1182w" sizes="(max-width: 760px) 92vw, 760px"><img src="img/fotos/azul-salon-grande-800.jpg" srcset="img/fotos/azul-salon-grande-800.jpg 800w, img/fotos/azul-salon-grande-1182.jpg 1182w" sizes="(max-width: 760px) 92vw, 760px" width="1182" height="665" alt="Salón del Azul: pared de rayas azules y blancas, sofá, butaca de mimbre, mesa y la cocina a la derecha" loading="lazy" decoding="async" style="--nat:1182px;--nat-alto:665px;--ar:1.7774"></picture><span class="vh">Ver las fotos del Azul</span></button></figure>
+            <dl class="apto__cifras"><div><dt><svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-personas" width="20" height="20"/></svg>Personas</dt><dd class="cifra">4</dd></div><div><dt><svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-puerta" width="20" height="20"/></svg>Dormitorios</dt><dd class="cifra">2</dd></div><div><dt><svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-cama" width="20" height="20"/></svg>Camas</dt><dd class="cifra">2</dd></div><div><dt><svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-euro" width="20" height="20"/></svg>€ la noche</dt><dd class="cifra">140</dd></div></dl>
+            <div class="apto__camas">
+              <ul class="apto__lista"><li><b>Dormitorio 1</b><span>una cama de matrimonio</span></li><li><b>Dormitorio 2</b><span>otra cama de matrimonio</span></li><li><b>Además</b><span>Dos dormitorios y salón con cocina, baño con ducha y chimenea</span></li></ul>
+              <p class="apto__precio">Precio por noche de su web: el definitivo, en Booking.</p>
+              <p class="apto__acc"><a class="btn btn--apto" href="https://www.booking.com/hotel/es/apartamentos-lagos-de-saliencia.es.html#room_242608003" target="_blank" rel="noopener">Reservar este en Booking<span class="vh"> (Booking, se abre en otra pestaña)</span></a><a class="btn btn--linea-apto" href="#reservar" data-reservar="azul">Ver fechas<span class="vh"> del Azul</span></a></p>
+            </div>
+          <div class="galeria">
+            <div class="galeria__indice" role="group" aria-label="Fotos del Azul por estancias"><button type="button" class="galeria__ir" data-ir="azul-dormitorio">Dormitorios <span class="cifra">3</span></button><button type="button" class="galeria__ir" data-ir="azul-salon">Salón <span class="cifra">1</span></button><button type="button" class="galeria__ir" data-ir="azul-cocina">Cocina <span class="cifra">1</span></button></div>
+            <ol class="galeria__tira" aria-label="Fotos del Azul"><li class="galeria__foto" id="g-azul-dormitorio" data-estancia="azul-dormitorio"><button type="button" data-visor="azul-dormitorio-grande" data-apto="azul"><picture data-foto="azul-dormitorio-grande"><source type="image/webp" srcset="img/fotos/azul-dormitorio-grande-800.webp 800w, img/fotos/azul-dormitorio-grande-1182.webp 1182w" sizes="498px"><img src="img/fotos/azul-dormitorio-grande-800.jpg" srcset="img/fotos/azul-dormitorio-grande-800.jpg 800w, img/fotos/azul-dormitorio-grande-1182.jpg 1182w" sizes="498px" width="1182" height="665" alt="Dormitorio del Azul: pared azul, piedra vista bajo el techo inclinado y la ventana de madera" loading="lazy" decoding="async" style="--nat:1182px;--nat-alto:665px;--ar:1.7774"></picture><span class="vh">Ver más grande</span></button></li><li class="galeria__foto" data-estancia="azul-dormitorio"><button type="button" data-visor="azul-dormitorio-2" data-apto="azul"><picture data-foto="azul-dormitorio-2"><source type="image/webp" srcset="img/fotos/azul-dormitorio-2-500.webp 500w" sizes="498px"><img src="img/fotos/azul-dormitorio-2-500.jpg" srcset="img/fotos/azul-dormitorio-2-500.jpg 500w" sizes="498px" width="500" height="281" alt="El otro dormitorio del Azul, con piedra vista y rayas azules junto a la ventana" loading="lazy" decoding="async" style="--nat:500px;--nat-alto:281px;--ar:1.7794"></picture><span class="vh">Ver más grande</span></button></li><li class="galeria__foto" data-estancia="azul-dormitorio"><button type="button" data-visor="azul-dormitorio-3" data-apto="azul"><picture data-foto="azul-dormitorio-3"><source type="image/webp" srcset="img/fotos/azul-dormitorio-3-500.webp 500w" sizes="498px"><img src="img/fotos/azul-dormitorio-3-500.jpg" srcset="img/fotos/azul-dormitorio-3-500.jpg 500w" sizes="498px" width="500" height="281" alt="Cama de matrimonio del Azul contra la pared de piedra" loading="lazy" decoding="async" style="--nat:500px;--nat-alto:281px;--ar:1.7794"></picture><span class="vh">Ver más grande</span></button></li><li class="galeria__foto" id="g-azul-salon" data-estancia="azul-salon"><button type="button" data-visor="azul-salon-ta" data-apto="azul"><picture data-foto="azul-salon-ta"><source type="image/webp" srcset="img/fotos/azul-salon-ta-708.webp 708w" sizes="442px"><img src="img/fotos/azul-salon-ta-708.jpg" srcset="img/fotos/azul-salon-ta-708.jpg 708w" sizes="442px" width="708" height="449" alt="El salón del Azul con la luz de la ventana grande y las lámparas blancas" loading="lazy" decoding="async" style="--nat:708px;--nat-alto:449px;--ar:1.5768"></picture><span class="vh">Ver más grande</span></button></li><li class="galeria__foto" id="g-azul-cocina" data-estancia="azul-cocina"><button type="button" data-visor="azul-cocina" data-apto="azul"><picture data-foto="azul-cocina"><source type="image/webp" srcset="img/fotos/azul-cocina-500.webp 500w" sizes="498px"><img src="img/fotos/azul-cocina-500.jpg" srcset="img/fotos/azul-cocina-500.jpg 500w" sizes="498px" width="500" height="281" alt="La cocina del Azul, abierta al salón, con el pasillo al fondo" loading="lazy" decoding="async" style="--nat:500px;--nat-alto:281px;--ar:1.7794"></picture><span class="vh">Ver más grande</span></button></li></ol>
+          </div>
+          </div>
+        </article>
+        <article class="apto apto--buhardilla" id="apto-rojo" data-apto="rojo" data-color="rojo" data-rayas aria-labelledby="t-rojo">
+          <div class="apto__pared" aria-hidden="true"></div>
+          <div class="apto__in env">
+            <header class="apto__cab">
+              <h3 class="apto__nombre" id="t-rojo">Rojo</h3>
+              <p class="apto__tipo"><svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-buhardilla" width="20" height="20"/></svg>Abuhardillado: bajo la pendiente del tejado</p>
+              <p class="apto__texto">Abuhardillado: una habitación con cama de matrimonio y un salón-cocina bajo las vigas, con rayas rojas y blancas.</p>
+            </header>
+            <figure class="apto__foto"><button type="button" data-visor="rojo-salon" data-apto="rojo"><picture data-foto="rojo-salon"><source type="image/webp" srcset="img/fotos/rojo-salon-500.webp 500w" sizes="(max-width: 760px) 92vw, 500px"><img src="img/fotos/rojo-salon-500.jpg" srcset="img/fotos/rojo-salon-500.jpg 500w" sizes="(max-width: 760px) 92vw, 500px" width="500" height="281" alt="Salón abuhardillado del Rojo: rayas rojas y blancas, vigas de madera, sofá y butaca de mimbre" loading="lazy" decoding="async" style="--nat:500px;--nat-alto:281px;--ar:1.7794"></picture><span class="vh">Ver las fotos del Rojo</span></button></figure>
+            <dl class="apto__cifras"><div><dt><svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-personas" width="20" height="20"/></svg>Personas</dt><dd class="cifra">2</dd></div><div><dt><svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-puerta" width="20" height="20"/></svg>Dormitorio</dt><dd class="cifra">1</dd></div><div><dt><svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-cama" width="20" height="20"/></svg>Cama</dt><dd class="cifra">1</dd></div><div><dt><svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-euro" width="20" height="20"/></svg>€ la noche</dt><dd class="cifra">100</dd></div></dl>
+            <div class="apto__camas">
+              <ul class="apto__lista"><li><b>Dormitorio</b><span>una cama de matrimonio</span></li><li><b>Además</b><span>Dormitorio y salón-cocina, baño con ducha y chimenea</span></li></ul>
+              <p class="apto__precio">Precio por noche de su web: el definitivo, en Booking.</p>
+              <p class="apto__acc"><a class="btn btn--apto" href="https://www.booking.com/hotel/es/apartamentos-lagos-de-saliencia.es.html#room_242608001" target="_blank" rel="noopener">Reservar este en Booking<span class="vh"> (Booking, se abre en otra pestaña)</span></a><a class="btn btn--linea-apto" href="#reservar" data-reservar="rojo">Ver fechas<span class="vh"> del Rojo</span></a></p>
+            </div>
+          <div class="galeria">
+            <div class="galeria__indice" role="group" aria-label="Fotos del Rojo por estancias"><button type="button" class="galeria__ir" data-ir="rojo-dormitorio">Dormitorios <span class="cifra">2</span></button><button type="button" class="galeria__ir" data-ir="rojo-salon">Salón-cocina <span class="cifra">2</span></button></div>
+            <ol class="galeria__tira" aria-label="Fotos del Rojo"><li class="galeria__foto" id="g-rojo-dormitorio" data-estancia="rojo-dormitorio"><button type="button" data-visor="rojo-dormitorio" data-apto="rojo"><picture data-foto="rojo-dormitorio"><source type="image/webp" srcset="img/fotos/rojo-dormitorio-500.webp 500w" sizes="498px"><img src="img/fotos/rojo-dormitorio-500.jpg" srcset="img/fotos/rojo-dormitorio-500.jpg 500w" sizes="498px" width="500" height="281" alt="Dormitorio del Rojo bajo el techo inclinado, con la pared de rayas rojas y blancas" loading="lazy" decoding="async" style="--nat:500px;--nat-alto:281px;--ar:1.7794"></picture><span class="vh">Ver más grande</span></button></li><li class="galeria__foto" data-estancia="rojo-dormitorio"><button type="button" data-visor="rojo-dormitorio-2" data-apto="rojo"><picture data-foto="rojo-dormitorio-2"><source type="image/webp" srcset="img/fotos/rojo-dormitorio-2-500.webp 500w" sizes="498px"><img src="img/fotos/rojo-dormitorio-2-500.jpg" srcset="img/fotos/rojo-dormitorio-2-500.jpg 500w" sizes="498px" width="500" height="281" alt="La cama de matrimonio del Rojo y el armario de madera" loading="lazy" decoding="async" style="--nat:500px;--nat-alto:281px;--ar:1.7794"></picture><span class="vh">Ver más grande</span></button></li><li class="galeria__foto" id="g-rojo-salon" data-estancia="rojo-salon"><button type="button" data-visor="rojo-salon-2" data-apto="rojo"><picture data-foto="rojo-salon-2"><source type="image/webp" srcset="img/fotos/rojo-salon-2-500.webp 500w" sizes="498px"><img src="img/fotos/rojo-salon-2-500.jpg" srcset="img/fotos/rojo-salon-2-500.jpg 500w" sizes="498px" width="500" height="281" alt="El salón del Rojo con la mesa de comer y la chimenea" loading="lazy" decoding="async" style="--nat:500px;--nat-alto:281px;--ar:1.7794"></picture><span class="vh">Ver más grande</span></button></li><li class="galeria__foto" data-estancia="rojo-salon"><button type="button" data-visor="rojo-cocina" data-apto="rojo"><picture data-foto="rojo-cocina"><source type="image/webp" srcset="img/fotos/rojo-cocina-500.webp 500w" sizes="498px"><img src="img/fotos/rojo-cocina-500.jpg" srcset="img/fotos/rojo-cocina-500.jpg 500w" sizes="498px" width="500" height="281" alt="La cocina del Rojo, en el mismo salón, con la pared roja" loading="lazy" decoding="async" style="--nat:500px;--nat-alto:281px;--ar:1.7794"></picture><span class="vh">Ver más grande</span></button></li></ol>
+          </div>
+          </div>
+        </article>
+        <article class="apto apto--buhardilla" id="apto-naranja-buhardilla" data-apto="naranja-buhardilla" data-color="naranja-buhardilla" data-rayas aria-labelledby="t-naranja-buhardilla">
+          <div class="apto__pared" aria-hidden="true"></div>
+          <div class="apto__in env">
+            <header class="apto__cab">
+              <h3 class="apto__nombre" id="t-naranja-buhardilla">Naranja abuhardillado</h3>
+              <p class="apto__tipo"><svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-buhardilla" width="20" height="20"/></svg>Abuhardillado: bajo la pendiente del tejado</p>
+              <p class="apto__texto">Abuhardillado: una habitación con cama de matrimonio y otra con dos individuales, y un salón-cocina bajo la pendiente del tejado.</p>
+            </header>
+            <figure class="apto__foto"><button type="button" data-visor="naranja-buhardilla-dormitorio" data-apto="naranja-buhardilla"><picture data-foto="naranja-buhardilla-dormitorio"><source type="image/webp" srcset="img/fotos/naranja-buhardilla-dormitorio-500.webp 500w" sizes="(max-width: 760px) 92vw, 500px"><img src="img/fotos/naranja-buhardilla-dormitorio-500.jpg" srcset="img/fotos/naranja-buhardilla-dormitorio-500.jpg 500w" sizes="(max-width: 760px) 92vw, 500px" width="500" height="281" alt="Dormitorio del Naranja abuhardillado con la pared de rayas naranjas y blancas y la ventana en el tejado" loading="lazy" decoding="async" style="--nat:500px;--nat-alto:281px;--ar:1.7794"></picture><span class="vh">Ver las fotos del Naranja abuhardillado</span></button></figure>
+            <dl class="apto__cifras"><div><dt><svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-personas" width="20" height="20"/></svg>Personas</dt><dd class="cifra">4</dd></div><div><dt><svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-puerta" width="20" height="20"/></svg>Dormitorios</dt><dd class="cifra">2</dd></div><div><dt><svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-cama" width="20" height="20"/></svg>Camas</dt><dd class="cifra">3</dd></div><div><dt><svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-euro" width="20" height="20"/></svg>€ la noche</dt><dd class="cifra">140</dd></div></dl>
+            <div class="apto__camas">
+              <ul class="apto__lista"><li><b>Dormitorio 1</b><span>una cama de matrimonio</span></li><li><b>Dormitorio 2</b><span>dos camas individuales</span></li><li><b>Además</b><span>Dos dormitorios y salón-cocina, baño con ducha y chimenea</span></li></ul>
+              <p class="apto__precio">Precio por noche de su web: el definitivo, en Booking.</p>
+              <p class="apto__acc"><a class="btn btn--apto" href="https://www.booking.com/hotel/es/apartamentos-lagos-de-saliencia.es.html#room_242608002" target="_blank" rel="noopener">Reservar este en Booking<span class="vh"> (Booking, se abre en otra pestaña)</span></a><a class="btn btn--linea-apto" href="#reservar" data-reservar="naranja-buhardilla">Ver fechas<span class="vh"> del Naranja abuhardillado</span></a></p>
+            </div>
+          <div class="galeria">
+            <div class="galeria__indice" role="group" aria-label="Fotos del Naranja abuhardillado por estancias"><button type="button" class="galeria__ir" data-ir="naranja-buhardilla-dormitorio">Dormitorios <span class="cifra">2</span></button><button type="button" class="galeria__ir" data-ir="naranja-buhardilla-salon">Salón-cocina <span class="cifra">2</span></button></div>
+            <ol class="galeria__tira" aria-label="Fotos del Naranja abuhardillado"><li class="galeria__foto" id="g-naranja-buhardilla-dormitorio" data-estancia="naranja-buhardilla-dormitorio"><button type="button" data-visor="naranja-buhardilla-dormitorio-2" data-apto="naranja-buhardilla"><picture data-foto="naranja-buhardilla-dormitorio-2"><source type="image/webp" srcset="img/fotos/naranja-buhardilla-dormitorio-2-500.webp 500w" sizes="498px"><img src="img/fotos/naranja-buhardilla-dormitorio-2-500.jpg" srcset="img/fotos/naranja-buhardilla-dormitorio-2-500.jpg 500w" sizes="498px" width="500" height="281" alt="La cama de matrimonio del Naranja abuhardillado bajo el techo inclinado" loading="lazy" decoding="async" style="--nat:500px;--nat-alto:281px;--ar:1.7794"></picture><span class="vh">Ver más grande</span></button></li><li class="galeria__foto" data-estancia="naranja-buhardilla-dormitorio"><button type="button" data-visor="naranja-buhardilla-dormitorio-3" data-apto="naranja-buhardilla"><picture data-foto="naranja-buhardilla-dormitorio-3"><source type="image/webp" srcset="img/fotos/naranja-buhardilla-dormitorio-3-500.webp 500w" sizes="498px"><img src="img/fotos/naranja-buhardilla-dormitorio-3-500.jpg" srcset="img/fotos/naranja-buhardilla-dormitorio-3-500.jpg 500w" sizes="498px" width="500" height="281" alt="Otro dormitorio del Naranja abuhardillado, con el armario de madera" loading="lazy" decoding="async" style="--nat:500px;--nat-alto:281px;--ar:1.7794"></picture><span class="vh">Ver más grande</span></button></li><li class="galeria__foto" id="g-naranja-buhardilla-salon" data-estancia="naranja-buhardilla-salon"><button type="button" data-visor="naranja-buhardilla-salon" data-apto="naranja-buhardilla"><picture data-foto="naranja-buhardilla-salon"><source type="image/webp" srcset="img/fotos/naranja-buhardilla-salon-500.webp 500w" sizes="498px"><img src="img/fotos/naranja-buhardilla-salon-500.jpg" srcset="img/fotos/naranja-buhardilla-salon-500.jpg 500w" sizes="498px" width="500" height="281" alt="Salón-cocina del Naranja abuhardillado bajo las vigas, con el sofá y la mesa de madera" loading="lazy" decoding="async" style="--nat:500px;--nat-alto:281px;--ar:1.7794"></picture><span class="vh">Ver más grande</span></button></li><li class="galeria__foto" data-estancia="naranja-buhardilla-salon"><button type="button" data-visor="naranja-buhardilla-cocina" data-apto="naranja-buhardilla"><picture data-foto="naranja-buhardilla-cocina"><source type="image/webp" srcset="img/fotos/naranja-buhardilla-cocina-500.webp 500w" sizes="498px"><img src="img/fotos/naranja-buhardilla-cocina-500.jpg" srcset="img/fotos/naranja-buhardilla-cocina-500.jpg 500w" sizes="498px" width="500" height="281" alt="La cocina y la chimenea del Naranja abuhardillado, con la pared naranja" loading="lazy" decoding="async" style="--nat:500px;--nat-alto:281px;--ar:1.7794"></picture><span class="vh">Ver más grande</span></button></li></ol>
+          </div>
+          </div>
+        </article>
+      <div class="env vistazo">
+        <h3 class="sub-tit">Los cinco, de un vistazo</h3>
+        <div class="tabla-caja" role="group" aria-label="Tabla comparativa de los cinco apartamentos">
+          <table class="tabla">
+            <caption class="vh">Los cinco apartamentos comparados</caption>
+            <thead><tr><th scope="col">Apartamento</th><th scope="col">Personas</th><th scope="col">Dormitorios</th><th scope="col">Camas</th><th scope="col">Abuhardillado</th><th scope="col">Noche</th></tr></thead>
+            <tbody>
+              <tr data-color="amarillo"><th scope="row"><i aria-hidden="true"></i>Amarillo</th><td class="cifra">2</td><td class="cifra">1</td><td>dos camas en la misma habitación</td><td>No</td><td class="cifra">100 €</td></tr>
+              <tr data-color="naranja"><th scope="row"><i aria-hidden="true"></i>Naranja</th><td class="cifra">4</td><td class="cifra">2</td><td>una cama de matrimonio + dos camas individuales</td><td>No</td><td class="cifra">140 €</td></tr>
+              <tr data-color="azul-apto"><th scope="row"><i aria-hidden="true"></i>Azul</th><td class="cifra">4</td><td class="cifra">2</td><td>una cama de matrimonio + otra cama de matrimonio</td><td>No</td><td class="cifra">140 €</td></tr>
+              <tr data-color="rojo"><th scope="row"><i aria-hidden="true"></i>Rojo</th><td class="cifra">2</td><td class="cifra">1</td><td>una cama de matrimonio</td><td>Sí</td><td class="cifra">100 €</td></tr>
+              <tr data-color="naranja-buhardilla"><th scope="row"><i aria-hidden="true"></i>Naranja abuhardillado</th><td class="cifra">4</td><td class="cifra">2</td><td>una cama de matrimonio + dos camas individuales</td><td>Sí</td><td class="cifra">140 €</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="fino">Precio por noche que da su web. El definitivo y las fechas libres, en Booking.</p>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- 4. LO QUE COMPARTEN -->
+  <section class="comparten" id="comparten" aria-labelledby="t-comparten">
+    <div class="env">
+      <h2 class="sec-tit" id="t-comparten">Lo que comparten los cinco</h2>
+      <p class="sec-sub">La sauna, el gimnasio y la terraza son de toda la casa. Y en cada apartamento, lo mismo para todos.</p>
+      <div class="comparten__rejilla">
+        <div class="comparte comparte--sauna">
+          <svg class="ico" width="56" height="56" aria-hidden="true"><use href="#i-sauna" width="56" height="56"/></svg>
+          <h3 class="comparte__nombre">Sauna</h3>
+          <p>Para todos los huéspedes de la casa.</p>
+        </div>
+        <div class="comparte comparte--gimnasio">
+          <svg class="ico" width="56" height="56" aria-hidden="true"><use href="#i-gimnasio" width="56" height="56"/></svg>
+          <h3 class="comparte__nombre">Gimnasio</h3>
+          <p>Para todos los huéspedes de la casa.</p>
+        </div>
+        <div class="comparte comparte--terraza">
+          <svg class="ico" width="56" height="56" aria-hidden="true"><use href="#i-terraza" width="56" height="56"/></svg>
+          <h3 class="comparte__nombre">Terraza</h3>
+          <p>Para todos los huéspedes de la casa.</p>
+        </div>
+        <div class="comparte comparte--cada">
+          <h3 class="sub-tit">En cada apartamento</h3>
+          <ul class="cada">
+            <li><svg class="ico" width="28" height="28" aria-hidden="true"><use href="#i-fuego" width="28" height="28"/></svg><span><b>Chimenea</b><small>En el salón de cada apartamento.</small></span></li>
+            <li><svg class="ico" width="28" height="28" aria-hidden="true"><use href="#i-cocina" width="28" height="28"/></svg><span><b>Cocina completamente equipada</b><small>Con lavadora (según Turismo Asturias).</small></span></li>
+            <li><svg class="ico" width="28" height="28" aria-hidden="true"><use href="#i-calefaccion" width="28" height="28"/></svg><span><b>Calefacción</b><small>En todo el apartamento.</small></span></li>
+            <li><svg class="ico" width="28" height="28" aria-hidden="true"><use href="#i-cama" width="28" height="28"/></svg><span><b>Colchón de excelente calidad</b><small>Con ropa de cama puesta.</small></span></li>
+            <li><svg class="ico" width="28" height="28" aria-hidden="true"><use href="#i-toalla" width="28" height="28"/></svg><span><b>Toallas</b><small>Y baño con ducha.</small></span></li>
+            <li><svg class="ico" width="28" height="28" aria-hidden="true"><use href="#i-tele" width="28" height="28"/></svg><span><b>Salón con televisión</b><small>Turismo Asturias cita también televisión en la habitación.</small></span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. DE CASA A LOS LAGOS: el hueco del 3D (agente Lugar 3D). El respaldo es de la Web. -->
+  <section class="lugar" id="lugar" aria-labelledby="t-lugar">
+    <div class="env lugar__cab">
+      <h2 class="sec-tit" id="t-lugar">De casa a los lagos</h2>
+      <p class="lugar__frase">De la puerta sale la carretera que sube al Alto de La Farrapona: <span class="cifra">7,6 km</span> hasta <span class="cifra">1.708 m</span>, con <span class="cifra">610 m</span> de subida al <span class="cifra">8,0 %</span> de media. Fue meta de La Vuelta a España en <span class="cifra">2011, 2014, 2020</span> y <span class="cifra">2025</span>. Arriba se deja el coche y se sigue a pie por los cuatro lagos glaciares de Saliencia: <span class="cifra">4,0 km</span> y <span class="cifra">1 h 20 min</span> de ida a paso de montaña (se vuelve por el mismo camino).</p>
+      <ol class="lugar__lagos">
+        <li><span class="cifra">1</span><b>Lago de La Cueva</b><small class="cifra">1.566 m</small></li>
+        <li><span class="cifra">2</span><b>Lago Almagrera o La Mina</b><small class="cifra">1.710 m</small></li>
+        <li><span class="cifra">3</span><b>Lago Cerveriz</b><small class="cifra">1.645 m</small></li>
+        <li><span class="cifra">4</span><b>Lago Calabazosa o Negro</b><small class="cifra">1.634 m</small></li>
+      </ol>
+    </div>
+    <div data-modulo="lugar">
+      <div class="lugar__respaldo env">
+        <figure class="perfil">
+          <svg viewBox="0 0 1200 380" role="img" aria-label="Perfil del camino de la casa a los lagos: de 1.098 a 1.746 metros en 11,6 kilómetros">
+            <path class="perfil__reja" d="M70 310.0H1160"/><text class="perfil__cota" x="60" y="314.0" text-anchor="end">1.000 m</text><path class="perfil__reja" d="M70 200.0H1160"/><text class="perfil__cota" x="60" y="204.0" text-anchor="end">1.400 m</text><path class="perfil__reja" d="M70 90.0H1160"/><text class="perfil__cota" x="60" y="94.0" text-anchor="end">1.800 m</text><path class="perfil__tramo perfil__tramo--carretera" d="M70.0 283.1L74.2 282.7L78.3 281.8L79.3 281.4L82.6 280.4L83.2 280.3L83.9 280.2L87.4 280.2L91.4 280.1L95.5 278.9L96.7 278.7L100.3 278.6L103.4 278.8L106.5 279.3L109.2 279.9L112.7 280.1L115.6 279.9L118.2 279.6L119.5 279.4L120.9 279.3L121.2 279.2L124.0 278.7L128.5 278.0L132.9 277.5L135.2 277.0L139.0 276.4L142.1 276.1L145.2 275.6L147.3 275.2L151.0 274.4L154.8 273.9L158.2 273.6L161.6 273.3L165.7 272.7L167.2 272.4L169.3 272.0L172.7 271.6L176.2 271.1L178.3 270.8L182.7 270.1L185.0 269.7L187.5 269.2L190.0 268.7L192.6 268.3L194.4 268.0L197.7 267.6L200.7 266.8L201.8 266.6L205.7 266.1L208.7 265.1L211.4 264.3L214.2 263.5L217.7 262.7L221.1 261.8L223.6 261.2L226.1 260.5L229.9 259.4L233.3 258.4L236.1 257.8L236.9 257.5L240.4 256.6L244.0 255.7L246.7 255.0L249.4 254.3L250.8 253.9L254.0 253.2L255.9 252.7L259.5 251.9L261.1 251.5L262.8 251.0L263.6 250.9L266.2 250.2L270.4 249.1L273.8 248.1L277.2 247.1L280.7 246.4L282.8 245.8L287.3 244.7L291.2 243.6L295.0 242.6L298.9 241.6L301.4 240.9L304.0 240.2L306.9 239.4L309.8 238.7L314.0 237.6L318.1 236.7L321.5 235.9L324.8 235.1L329.3 233.9L333.2 232.8L336.9 231.8L340.7 230.8L344.4 229.9L348.0 228.7L351.1 227.8L352.1 227.6L355.6 226.8L357.8 226.1L359.8 225.5L363.9 224.4L366.9 223.6L369.8 222.8L371.4 222.3L375.6 221.4L376.8 221.2L378.6 220.7L380.1 220.3L382.5 219.6L383.1 219.4L385.0 218.9L385.8 218.7L389.5 217.6L393.1 216.5L396.3 215.6L400.8 214.7L403.3 214.1L405.8 213.3L409.7 212.3L412.4 211.6L415.7 210.7L418.4 209.9L422.0 209.0L425.5 208.1L428.0 207.3L429.6 207.0L431.7 206.5L434.9 205.6L439.0 204.6L443.3 203.6L447.8 202.4L450.4 201.5L454.2 200.5L457.9 199.5L462.1 198.3L465.4 197.4L469.2 196.2L472.6 195.4L475.9 194.5L478.6 193.7L482.6 192.4L487.3 190.8L492.0 189.3L496.4 188.3L500.6 187.2L504.0 186.4L505.3 186.2L506.7 186.0L510.8 185.1L514.2 184.2L517.4 183.4L520.7 182.7L523.2 182.1L525.2 181.5L529.3 180.3L531.1 179.8L532.8 179.3L534.7 178.9L539.3 177.7L541.0 177.4L541.8 177.2L545.0 176.5L548.9 175.5L552.1 174.9L555.2 174.1L556.1 173.9L557.1 173.6L558.0 173.3L560.8 172.5L563.2 171.9L563.7 171.8L564.9 171.5L566.5 171.1L569.9 170.4L573.3 169.5L574.5 169.2L575.3 169.0L576.6 168.6L578.3 168.2L580.8 167.7L583.4 167.0L585.1 166.5L588.0 165.7L589.0 165.4L591.4 164.8L592.2 164.5L593.3 164.2L594.2 163.9L595.1 163.5L597.5 162.8L600.5 162.1L603.5 161.3L608.0 160.0L612.5 158.9L614.7 158.5L616.7 158.0L619.0 157.5L620.5 157.1L623.0 156.5L625.4 155.8L626.3 155.6L628.0 155.1L631.4 154.3L635.2 153.3L636.0 153.0L636.8 152.8L640.7 151.7L643.6 150.9L646.1 150.3L649.1 149.7L651.0 149.3L654.3 148.4L656.7 147.7L659.2 147.1L659.9 147.0L661.1 146.7L663.4 146.0L664.3 145.7L668.6 144.5L669.8 144.1L671.8 143.6L674.6 142.9L679.1 141.9L682.2 141.1L682.9 140.9L683.9 140.5L685.1 140.1L685.9 139.9L688.0 139.3L688.8 139.0L689.4 138.9L691.1 138.4L695.2 137.3L698.6 136.3L700.4 135.8L703.1 135.1L707.2 133.9L711.3 132.9L715.8 131.8L717.1 131.5L720.3 130.7L721.5 130.4L723.4 130.0L726.5 129.2L727.1 129.0L729.4 128.4L730.8 128.1L733.8 127.3L736.9 126.5L740.4 125.6L744.3 124.6L748.1 123.6L751.5 122.7L753.6 122.0L757.0 121.0L760.5 120.2L763.9 119.5L765.2 119.2L767.8 118.7L769.6 118.2L771.6 117.6L772.5 117.4L776.6 116.4L780.3 115.8L784.6 115.3L785.8 115.3"/><path class="perfil__tramo perfil__tramo--senda" d="M785.8 115.3L787.1 115.3L789.4 115.5L791.4 116.0L793.6 116.8L796.0 117.4L798.0 117.8L800.2 118.5L800.8 118.8L801.5 118.9L803.1 119.2L805.1 119.8L807.0 120.3L809.0 120.9L810.6 121.3L812.1 121.7L813.7 122.0L815.3 122.3L817.2 122.8L819.3 123.4L821.4 123.8L823.7 124.2L825.2 124.7L826.7 125.0L828.2 125.1L829.7 125.5L830.8 125.9L831.9 126.1L832.6 126.3L833.3 126.4L833.8 126.5L835.3 126.9L836.3 127.1L837.8 127.4L839.4 127.6L839.9 127.7L840.5 127.7L841.8 128.0L843.1 128.3L844.3 128.4L845.5 128.7L846.7 128.9L847.4 129.1L848.7 129.3L849.8 129.6L852.0 130.3L853.6 130.6L855.7 131.1L857.9 131.8L859.3 132.1L860.6 132.3L861.3 132.4L862.0 132.5L863.4 132.8L864.3 133.1L865.5 133.3L866.9 133.4L867.8 133.5L869.1 133.6L869.9 133.8L871.0 134.1L872.6 134.8L874.2 135.6L875.2 135.6L875.9 135.6L877.4 136.2L878.6 136.9L880.0 137.5L881.7 138.4L883.7 138.1L885.6 138.5L887.6 139.5L889.6 140.4L891.2 141.0L892.8 141.5L894.5 141.9L895.6 142.1L897.7 142.3L898.8 142.3L899.8 142.3L900.8 142.3L902.6 142.1L904.6 142.0L905.7 142.1L907.4 142.3L909.2 142.6L911.0 142.9L912.4 143.1L913.8 143.4L915.3 143.7L916.8 144.0L918.7 144.1L920.9 144.2L922.1 144.2L923.0 144.1L924.3 144.0L925.5 143.8L926.2 143.6L926.8 143.4L928.7 142.8L929.2 142.6L929.8 142.4L931.5 141.9L933.1 141.2L934.8 140.4L936.5 139.9L938.3 139.2L940.0 138.5L941.4 137.9L942.7 137.4L944.7 136.6L946.4 135.8L947.9 135.0L949.4 134.6L949.9 134.6L950.4 134.5L950.9 134.4L952.3 134.0L954.1 133.3L955.8 132.5L957.1 132.1L958.3 131.6L959.4 130.9L960.6 130.4L962.8 129.5L965.0 128.4L967.1 127.5L969.2 126.7L971.4 126.1L972.3 125.6L974.0 124.8L975.6 124.2L977.4 123.6L979.3 122.8L980.6 122.2L981.8 121.5L982.7 121.0L983.9 120.4L984.1 120.3L984.6 120.1L985.3 119.8L986.8 119.1L988.1 118.6L989.4 118.0L991.8 116.8L993.7 115.9L995.6 114.9L997.4 113.6L999.3 112.8L1001.4 111.9L1003.6 111.0L1004.1 110.8L1005.4 110.3L1006.6 110.0L1008.2 110.0L1009.8 109.7L1012.0 109.3L1013.4 109.3L1014.8 109.3L1015.5 109.1L1016.0 109.0L1017.0 108.9L1018.3 108.8L1019.5 108.7L1020.3 108.5L1021.1 108.2L1022.3 107.8L1024.5 106.9L1026.1 106.0L1027.0 105.6L1028.8 105.2L1030.0 105.1L1030.9 105.0L1032.2 105.0L1034.4 105.5L1036.7 106.0L1037.7 106.4L1039.4 107.0L1040.7 107.4L1042.4 108.0L1044.3 108.5L1046.2 109.1L1047.6 109.4L1048.9 109.8L1050.8 110.4L1051.8 110.6L1053.9 111.4L1056.0 111.9L1058.0 112.5L1059.7 113.1L1060.9 113.5L1063.0 114.0L1064.9 114.6L1065.8 114.8L1066.8 115.1L1067.6 115.4L1068.7 115.5L1070.7 116.0L1072.0 116.4L1073.2 116.6L1075.2 117.0L1076.3 117.3L1077.3 117.5L1079.4 117.9L1079.9 118.0L1081.7 118.3L1083.4 118.7L1084.6 119.0L1085.5 119.3L1086.1 119.5L1087.4 119.9L1088.7 120.4L1090.5 121.1L1092.8 122.1L1095.2 123.0L1096.8 123.5L1098.4 124.1L1100.0 124.7L1101.7 125.1L1103.4 125.6L1104.7 125.9L1106.1 126.4L1107.6 127.3L1109.1 128.0L1110.6 128.7L1111.9 129.5L1113.7 130.6L1115.1 131.1L1116.5 131.3L1118.2 131.3L1119.9 131.3L1122.1 131.5L1122.5 131.4L1124.0 131.4L1125.4 131.2L1127.2 131.1L1129.2 130.7L1130.8 130.1L1132.5 129.5L1134.4 129.6L1136.2 129.7L1138.4 130.1L1140.5 130.0L1141.9 130.0L1143.3 130.5L1144.7 130.7L1146.7 129.7L1148.6 129.2L1150.6 129.5L1152.7 129.3L1154.4 129.2L1156.1 129.2L1157.9 128.8L1159.1 128.5L1160.0 128.5"/><g class="perfil__hito"><circle cx="70.0" cy="283.3" r="4"/><text x="70.0" y="249.3" text-anchor="start" class="perfil__km">km 0</text><text x="70.0" y="267.3" text-anchor="start">Lagos de Saliencia</text></g><g class="perfil__hito"><circle cx="439.8" cy="204.4" r="4"/><text x="439.8" y="170.4" text-anchor="middle" class="perfil__km">km 3,9</text><text x="439.8" y="188.4" text-anchor="middle">Las Pantanonas</text></g><g class="perfil__hito"><circle cx="482.3" cy="192.6" r="4"/></g><g class="perfil__hito"><circle cx="593.6" cy="164.0" r="4"/><text x="593.6" y="130.0" text-anchor="middle" class="perfil__km">km 5,6</text><text x="593.6" y="148.0" text-anchor="middle">Puertos de la Farrapona</text></g><g class="perfil__hito"><circle cx="786.1" cy="115.3" r="4"/><text x="786.1" y="81.3" text-anchor="middle" class="perfil__km">km 7,6</text><text x="786.1" y="99.3" text-anchor="middle">Alto de La Farrapona</text></g><g class="perfil__hito"><circle cx="900.3" cy="142.3" r="4"/></g><g class="perfil__hito"><circle cx="922.0" cy="144.2" r="4"/><text x="922.0" y="110.2" text-anchor="middle" class="perfil__km">km 9</text><text x="922.0" y="128.2" text-anchor="middle">Lago de La Cueva</text></g><g class="perfil__hito"><circle cx="959.7" cy="130.7" r="4"/></g><g class="perfil__hito"><circle cx="984.2" cy="120.5" r="4"/></g><g class="perfil__hito"><circle cx="1017.3" cy="109.0" r="4"/></g><g class="perfil__hito"><circle cx="1128.6" cy="130.7" r="4"/><text x="1128.6" y="96.7" text-anchor="middle" class="perfil__km">km 11,2</text><text x="1128.6" y="114.7" text-anchor="middle">Lago Cerveriz</text></g><g class="perfil__hito"><circle cx="1159.7" cy="128.5" r="4"/><text x="1159.7" y="94.5" text-anchor="end" class="perfil__km">km 11,6</text><text x="1159.7" y="112.5" text-anchor="end">Lago Calabazosa o Negro</text></g>
+          </svg>
+          <figcaption>En coche hasta La Farrapona y a pie por la senda de los lagos. Relieve: MDT del IGN.</figcaption>
+        </figure>
+        <ol class="lugar__hitos">
+          <li><span class="cifra">km 0</span><b>Lagos de Saliencia</b><small class="cifra">1.097 m</small></li>
+          <li><span class="cifra">km 3,9</span><b>Las Pantanonas</b><small class="cifra">1.384 m</small></li>
+          <li><span class="cifra">km 4,4</span><b>Carbonedo</b><small class="cifra">1.427 m</small></li>
+          <li><span class="cifra">km 5,6</span><b>Puertos de la Farrapona</b><small class="cifra">1.531 m</small></li>
+          <li><span class="cifra">km 7,6</span><b>Alto de La Farrapona</b><small class="cifra">1.708 m</small></li>
+          <li><span class="cifra">km 8,8</span><b>Mirador Peña la Cueva</b><small class="cifra">1.610 m</small></li>
+          <li><span class="cifra">km 9</span><b>Lago de La Cueva</b><small class="cifra">1.603 m</small></li>
+          <li><span class="cifra">km 9,4</span><b>La Minería del Hierro en los Lagos de Saliencia</b><small class="cifra">1.652 m</small></li>
+          <li><span class="cifra">km 9,7</span><b>Mirador Lago la Cueva</b><small class="cifra">1.689 m</small></li>
+          <li><span class="cifra">km 10</span><b>Lago Almagrera o La Mina</b><small class="cifra">1.731 m</small></li>
+          <li><span class="cifra">km 11,2</span><b>Lago Cerveriz</b><small class="cifra">1.652 m</small></li>
+          <li><span class="cifra">km 11,6</span><b>Lago Calabazosa o Negro</b><small class="cifra">1.660 m</small></li>
+        </ol>
+      </div>
+    </div>
+    <p class="env fino lugar__fuente">La Vuelta: lavuelta.es. Cotas y relieve: MDT y PNOA del IGN (CC BY 4.0). Lagos, carreteras y sendas: OpenStreetMap (ODbL). Para la montaña, calzado y previsión: arriba el tiempo cambia deprisa.</p>
+  </section>
+
+  <!-- 6 y 7. DESDE LA CASA (el tiempo como bandas) y A PIE Y EN BICI -->
+  <section class="cerca" id="cerca" aria-labelledby="t-cerca">
+    <div class="env">
+      <h2 class="sec-tit" id="t-cerca">Desde la casa</h2>
+      <p class="sec-sub">¿Cuánto tiempo tienes? Cada banda es lo que se tarda en coche desde la puerta.</p>
+      <div class="tiempo" data-modulo="distancias">
+        <div class="tabla-caja" role="group" aria-label="Tabla: cuánto se tarda en coche desde la casa">
+          <table class="tabla dist__tabla">
+            <caption class="vh">Minutos y kilómetros en coche desde Lagos de Saliencia</caption>
+            <thead><tr><th scope="col">Sitio</th><th scope="col">En coche</th><th scope="col">Distancia</th></tr></thead>
+            <tbody>
+              <tr data-sitio="farrapona"><th scope="row">Alto de La Farrapona<small>El aparcamiento del puerto: desde aquí, a pie a los lagos</small></th><td class="cifra">15 min</td><td class="cifra">7,6 km</td></tr>
+              <tr data-sitio="pola"><th scope="row">Pola de Somiedo<small>La capital del concejo: tiendas, farmacia y centro de salud</small></th><td class="cifra">23 min</td><td class="cifra">15,2 km</td></tr>
+              <tr data-sitio="centro"><th scope="row">Centro de Interpretación del Parque<small>Información del Parque Natural, en Pola de Somiedo</small></th><td class="cifra">23 min</td><td class="cifra">15,3 km</td></tr>
+              <tr data-sitio="valle"><th scope="row">Valle de Lago<small>De aquí sale la senda al Lago del Valle</small></th><td class="cifra">35 min</td><td class="cifra">23,2 km</td></tr>
+              <tr data-sitio="vildas"><th scope="row">Villar de Vildas<small>De aquí se sube a pie a la braña de La Pornacal</small></th><td class="cifra">48 min</td><td class="cifra">34 km</td></tr>
+              <tr data-sitio="veigas"><th scope="row">Veigas<small>El Ecomuseo de Somiedo está en este pueblo (no figura en el mapa: se mide hasta el pueblo)</small></th><td class="cifra">13 min</td><td class="cifra">8,3 km</td></tr>
+              <tr data-sitio="puerto"><th scope="row">Puerto de Somiedo<small>El alto hacia León, a 1.485 m</small></th><td class="cifra">37 min</td><td class="cifra">26,5 km</td></tr>
+              <tr data-sitio="prehistoria"><th scope="row">Parque de la Prehistoria<small>Museo de arte rupestre, en Teverga</small></th><td class="cifra">53 min</td><td class="cifra">42 km</td></tr>
+              <tr data-sitio="casaoso"><th scope="row">Casa del Oso<small>Centro de la Fundación Oso Pardo, en Proaza</small></th><td class="cifra">1 h 07 min</td><td class="cifra">54 km</td></tr>
+              <tr data-sitio="belmonte"><th scope="row">Belmonte de Miranda<small>La villa del valle del Pigüeña, de camino a Oviedo</small></th><td class="cifra">47 min</td><td class="cifra">38 km</td></tr>
+              <tr data-sitio="villablino"><th scope="row">Villablino<small>Laciana, al otro lado del puerto (León)</small></th><td class="cifra">1 h</td><td class="cifra">47 km</td></tr>
+              <tr data-sitio="oviedo"><th scope="row">Oviedo<small>Ciudad</small></th><td class="cifra">1 h 31 min</td><td class="cifra">86 km</td></tr>
+              <tr data-sitio="aeropuerto"><th scope="row">Aeropuerto de Asturias<small>Aeropuerto</small></th><td class="cifra">1 h 32 min</td><td class="cifra">81 km</td></tr>
+              <tr data-sitio="leon"><th scope="row">León<small>Ciudad</small></th><td class="cifra">1 h 52 min</td><td class="cifra">101 km</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <p class="fino">Rutas en coche de OSRM sobre OpenStreetMap, calculadas el 27 de noviembre de 2026 desde la puerta de la casa: sin tráfico ni paradas, orientativas. La Farrapona, con los kilómetros del camino de «De casa a los lagos».</p>
+      <div class="pie-bici" id="a-pie">
+        <h3 class="sub-tit">A pie y en bici</h3>
+        <ul class="pie-bici__lista">
+          <li><svg class="ico" width="32" height="32" aria-hidden="true"><use href="#i-pie" width="32" height="32"/></svg><div><b>Los lagos de Saliencia</b><p>Desde el aparcamiento del Alto de La Farrapona, a pie por los cuatro lagos: el camino está en «De casa a los lagos».</p></div></li>
+          <li><svg class="ico" width="32" height="32" aria-hidden="true"><use href="#i-lago" width="32" height="32"/></svg><div><b>El Lago del Valle</b><p>Sale de Valle de Lago (<span class="cifra">35 min</span> en coche).</p></div></li>
+          <li><svg class="ico" width="32" height="32" aria-hidden="true"><use href="#i-camino" width="32" height="32"/></svg><div><b>El Real Camín de la Mesa</b><p>El viejo camino entre León y Asturias por la sierra de la Mesa, hoy sendero de gran recorrido (GR 101).</p></div></li>
+          <li><svg class="ico" width="32" height="32" aria-hidden="true"><use href="#i-parque" width="32" height="32"/></svg><div><b>Las brañas</b><p>Como La Pornacal, a la que se sube a pie desde Villar de Vildas (<span class="cifra">48 min</span> en coche).</p></div></li>
+          <li><svg class="ico" width="32" height="32" aria-hidden="true"><use href="#i-bici" width="32" height="32"/></svg><div><b>En bici, La Farrapona</b><p>La subida por Somiedo empieza en la puerta: <span class="cifra">7,6 km</span> y <span class="cifra">610 m</span> hasta el alto, al <span class="cifra">8,0 %</span> de media y al <span class="cifra">9,5 %</span> el kilómetro más duro.</p></div></li>
+        </ul>
+        <p class="fino">Osos, lobos, urogallos, rebecos y ciervos viven en el parque. Se miran de lejos y en silencio, sin salirse de los caminos.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. RESERVAR: el simulador, marcado -->
+  <section class="reservar" id="reservar" aria-labelledby="t-reservar">
+    <div class="env">
+      <h2 class="sec-tit" id="t-reservar">Ver fechas</h2>
+      <p class="demo" role="note"><svg class="ico" width="22" height="22" aria-hidden="true"><use href="#i-info" width="22" height="22"/></svg><span><b>Demostración:</b> así funcionaría su propio motor de reservas. Los días ocupados son de ejemplo; la disponibilidad real, en Booking.</span></p>
+      <div class="reservar__in">
+        <div class="sim" data-modulo="reserva">
+          <div class="sim__respaldo">
+            <p>Las fechas libres y el precio se ven en Booking, apartamento por apartamento:</p>
+            <ul class="sim__enlaces">
+              <li data-color="amarillo"><i aria-hidden="true"></i><a href="https://www.booking.com/hotel/es/apartamentos-lagos-de-saliencia.es.html#room_242608004" target="_blank" rel="noopener">Amarillo<span class="vh"> (Booking, se abre en otra pestaña)</span></a><span class="cifra">2 personas · 100 €</span></li>
+              <li data-color="naranja"><i aria-hidden="true"></i><a href="https://www.booking.com/hotel/es/apartamentos-lagos-de-saliencia.es.html#room_242608005" target="_blank" rel="noopener">Naranja<span class="vh"> (Booking, se abre en otra pestaña)</span></a><span class="cifra">4 personas · 140 €</span></li>
+              <li data-color="azul-apto"><i aria-hidden="true"></i><a href="https://www.booking.com/hotel/es/apartamentos-lagos-de-saliencia.es.html#room_242608003" target="_blank" rel="noopener">Azul<span class="vh"> (Booking, se abre en otra pestaña)</span></a><span class="cifra">4 personas · 140 €</span></li>
+              <li data-color="rojo"><i aria-hidden="true"></i><a href="https://www.booking.com/hotel/es/apartamentos-lagos-de-saliencia.es.html#room_242608001" target="_blank" rel="noopener">Rojo<span class="vh"> (Booking, se abre en otra pestaña)</span></a><span class="cifra">2 personas · 100 €</span></li>
+              <li data-color="naranja-buhardilla"><i aria-hidden="true"></i><a href="https://www.booking.com/hotel/es/apartamentos-lagos-de-saliencia.es.html#room_242608002" target="_blank" rel="noopener">Naranja abuhardillado<span class="vh"> (Booking, se abre en otra pestaña)</span></a><span class="cifra">4 personas · 140 €</span></li>
+            </ul>
+          </div>
+        </div>
+        <aside class="directo" aria-labelledby="t-directo">
+          <h3 class="sub-tit" id="t-directo">O pedirlo directo</h3>
+          <p>Por teléfono o por correo, sin comisión de por medio.</p>
+          <ul class="directo__medios">
+            <li><svg class="ico" width="24" height="24" aria-hidden="true"><use href="#i-tel" width="24" height="24"/></svg><a class="cifra" href="tel:+34660615002">660 615 002</a><small>Teléfono</small></li>
+            <li><svg class="ico" width="24" height="24" aria-hidden="true"><use href="#i-correo" width="24" height="24"/></svg><a href="mailto:lagosdesaliencia@gmail.com">lagosdesaliencia@gmail.com</a><small>Correo</small></li>
+          </ul>
+          <p class="fino">Abierto todo el año. Esta página no guarda ni envía nada.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. CÓMO LLEGAR Y CONTACTO -->
+  <section class="contacto" id="contacto" aria-labelledby="t-contacto">
+    <div class="env contacto__in">
+      <div class="contacto__texto">
+        <h2 class="sec-tit" id="t-contacto">Cómo llegar</h2>
+        <p class="contacto__dir">La Torre s/n<br><span class="cifra">33840</span> Saliencia, Somiedo (Asturias)</p>
+        <div class="rutas">
+          <div class="ruta">
+            <h3>Desde Asturias <span><span class="cifra">1 h 31 min</span> · <span class="cifra">86 km</span> desde Oviedo</span></h3>
+            <p>Por la N-634 hacia A Coruña y, cerca de Cornellana, la AS-15 hasta Puente San Martín. Allí, la AS-227 sube por el río Pigüeña y Belmonte de Miranda hasta Aguasmestas. Otra entrada: desde Teverga por la AS-265 y el puerto de San Lorenzo.</p>
+          </div>
+          <div class="ruta">
+            <h3>Desde Madrid <span><span class="cifra">5 h 35 min</span> · <span class="cifra">451 km</span></span></h3>
+            <p>Por la A-6 y la A-66 hasta la salida de Villablino; la CL-626 hasta Piedrafita de Babia, donde empieza el puerto de Somiedo, y bajada a Pola de Somiedo.</p>
+          </div>
+          <div class="ruta">
+            <h3>Desde Pola de Somiedo <span><span class="cifra">23 min</span> · <span class="cifra">15,2 km</span></span></h3>
+            <p>Un kilómetro después de Pola, a la derecha según la señal, y carretera arriba hasta Saliencia.</p>
+          </div>
+        </div>
+        <p class="fino">Tiempos y kilómetros de OSRM (OpenStreetMap), sin tráfico. Desde Madrid, por el puerto de Somiedo, como indica la casa.</p>
+        <ul class="contacto__medios">
+          <li><svg class="ico" width="24" height="24" aria-hidden="true"><use href="#i-tel" width="24" height="24"/></svg><a class="cifra" href="tel:+34660615002">660 615 002</a><small>Teléfono</small></li>
+          <li><svg class="ico" width="24" height="24" aria-hidden="true"><use href="#i-correo" width="24" height="24"/></svg><a href="mailto:lagosdesaliencia@gmail.com">lagosdesaliencia@gmail.com</a><small>Correo</small></li>
+          <li><svg class="ico" width="24" height="24" aria-hidden="true"><use href="#i-facebook" width="24" height="24"/></svg><a href="https://www.facebook.com/lagosdesaliencia" target="_blank" rel="noopener">lagosdesaliencia<span class="vh"> (Facebook, se abre en otra pestaña)</span></a><small>Facebook</small></li>
+        </ul>
+      </div>
+      <div class="mapa" id="mapa" data-q="Lagos de Saliencia, La Torre s/n, 33840 Saliencia, Somiedo, Asturias">
+        <button class="mapa__btn" type="button" id="mapa-btn"><svg class="ico" width="34" height="34" aria-hidden="true"><use href="#i-mapa" width="34" height="34"/></svg><b>Ver el mapa</b><small>Se carga Google Maps, que puede poner sus cookies.</small></button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ pie: el objeto se completa (PLIEGO §5 bis). La portada abrió con las cinco bandas, una que se abre y las
+     otras que ceden; el pie las cierra en reposo, las cinco juntas sobre el azul de la fachada, cada una de su color ============ -->
+<footer class="pie cobalto" id="pie">
+  <div class="env">
+    <ol class="pie__bandas" aria-label="Los cinco apartamentos">
+      <li class="pie__banda" data-color="amarillo" data-rayas><a href="#apto-amarillo"><span>Amarillo</span></a></li>
+      <li class="pie__banda" data-color="naranja"><a href="#apto-naranja"><span>Naranja</span></a></li>
+      <li class="pie__banda" data-color="azul-apto" data-rayas><a href="#apto-azul"><span>Azul</span></a></li>
+      <li class="pie__banda" data-color="rojo" data-rayas data-buhardilla><a href="#apto-rojo"><span>Rojo</span></a></li>
+      <li class="pie__banda" data-color="naranja-buhardilla" data-rayas data-buhardilla><a href="#apto-naranja-buhardilla"><span>Naranja abuhardillado</span></a></li>
+    </ol>
+    <p class="pie__frase">Cinco apartamentos, cada uno de su color.</p>
+    <div class="pie__cols">
+      <div>
+        <h2 class="pie__h">Dónde</h2>
+        <p>La Torre s/n<br><span class="cifra">33840</span> Saliencia, Somiedo<br>Asturias</p>
+        <p><a href="#contacto">Cómo llegar</a></p>
+      </div>
+      <div>
+        <h2 class="pie__h">Reservas</h2>
+        <p><a class="cifra" href="tel:+34660615002">660 615 002</a><br><a href="mailto:lagosdesaliencia@gmail.com">lagosdesaliencia@gmail.com</a><br><a href="https://www.booking.com/hotel/es/apartamentos-lagos-de-saliencia.es.html" target="_blank" rel="noopener">Booking<span class="vh"> (Booking, se abre en otra pestaña)</span></a></p>
+      </div>
+      <div>
+        <h2 class="pie__h">La casa</h2>
+        <p><a href="#apartamentos">Los cinco apartamentos</a><br><a href="#comparten">Sauna, gimnasio y terraza</a><br><a href="#lugar">De casa a los lagos</a><br><a href="#cerca">Desde la casa</a></p>
+      </div>
+      <div class="pie__registro">
+        <img class="pie__logo" src="marca/logo.png" width="60" height="45" alt="Logotipo de Lagos de Saliencia">
+        <p>Apartamentos rurales de <span class="cifra">3</span> llaves<br>Registro de turismo <span class="cifra">AR0517</span></p>
+      </div>
+    </div>
+    <div class="pie__creditos">
+      <h2 class="pie__h">Fotos y datos</h2>
+      <p>Fotos: las de la casa en su web, en Turismo Asturias y en su Facebook. Logotipo: el suyo. Relieve, cotas y ortofoto: © Instituto Geográfico Nacional (MDT y PNOA, CC BY 4.0). Carreteras, sendas, lagos y sitios: © colaboradores de OpenStreetMap (ODbL), rutas con OSRM. Parcela de la casa: Dirección General del Catastro. Finales de La Vuelta: lavuelta.es. Letra: Mona Sans (SIL OFL). Iconos: Phosphor (MIT).</p>
+    </div>
+    <div class="pie__legal">
+      <nav aria-label="Legal"><a href="aviso-legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a><a href="accesibilidad.html">Accesibilidad</a><button type="button" id="abrir-cookies">Preferencias de cookies</button></nav>
+      <p>© <span id="anno">2026</span> [titular por confirmar] · Lagos de Saliencia · Registro <span class="cifra">AR0517</span></p>
+    </div>
+  </div>
+</footer>
+
+<div class="cookies" id="cookies" role="region" aria-label="Aviso de cookies" hidden>
+  <p>Sin cookies de análisis ni de publicidad: solo se guarda que has visto este aviso. El mapa es de Google y solo se carga si lo pides. <a href="cookies.html">Más información</a></p>
+  <div class="cookies__acc">
+    <button class="btn btn--acento" type="button" id="ck-si">Entendido</button>
+    <button class="btn btn--linea" type="button" id="ck-no">Solo lo necesario</button>
+  </div>
+</div>
+
+<!-- el visor de fotos: se abre por el NOMBRE de la foto, no por su puesto (checklist 11). Nunca amplía una foto. -->
+<dialog class="visor" id="visor" aria-labelledby="visor-tit">
+  <div class="visor__in">
+    <p class="visor__tit" id="visor-tit"></p>
+    <figure class="visor__fig"><img id="visor-img" alt="" decoding="async"><figcaption id="visor-pie"></figcaption></figure>
+    <button class="visor__btn visor__ant" type="button" id="visor-ant" aria-label="Foto anterior"><svg class="ico" width="24" height="24" aria-hidden="true" style="transform:scaleX(-1)"><use href="#i-flecha" width="24" height="24"/></svg></button>
+    <button class="visor__btn visor__sig" type="button" id="visor-sig" aria-label="Foto siguiente"><svg class="ico" width="24" height="24" aria-hidden="true"><use href="#i-flecha" width="24" height="24"/></svg></button>
+    <p class="visor__cuenta cifra" id="visor-cuenta" aria-live="polite"></p>
+    <button class="visor__cerrar" type="button" id="visor-cerrar"><svg class="ico" width="22" height="22" aria-hidden="true"><use href="#i-cerrar" width="22" height="22"/></svg><span>Cerrar</span></button>
+  </div>
+</dialog>
+
+<!-- MANDO DE MAQUETA (no viaja al cliente): solo con ?revision -->
+<div class="mando" id="mando" role="group" aria-label="Dos versiones de la misma web" hidden>
+  <span class="mando__eti">Versión</span>
+  <button type="button" data-densidad="color" aria-pressed="true">Color</button>
+  <button type="button" data-densidad="sobria" aria-pressed="false">Sobria</button>
+</div>
+<!-- fin del MANDO DE MAQUETA -->
+
+<script type="application/json" id="datos-fotos">{"amarillo":{"nombre":"Amarillo","fotos":[{"n":"amarillo-dormitorio-grande","alt":"Dormitorio del Amarillo: pared de mostaza, piedra vista encima del cabecero, colcha blanca con manta de punto y la ventana de contraventanas de madera","e":"Dormitorio","anchos":[800,1182],"ancho":1182,"alto":665},{"n":"amarillo-dormitorio-ta","alt":"El dormitorio del Amarillo visto desde la puerta, con la ventana abierta al verde","e":"Dormitorio","anchos":[708],"ancho":708,"alto":449},{"n":"amarillo-dormitorio-2","alt":"La cama del Amarillo junto a la pared de rayas amarillas y blancas","e":"Dormitorio","anchos":[500],"ancho":500,"alto":281},{"n":"amarillo-dormitorio-3","alt":"Dormitorio del Amarillo con el armario de madera al lado de la cama","e":"Dormitorio","anchos":[500],"ancho":500,"alto":281},{"n":"amarillo-salon","alt":"Salón del Amarillo: sofá gris, butaca de mimbre y la chimenea negra delante de la pared de piedra","e":"Salón","anchos":[500],"ancho":500,"alto":281},{"n":"amarillo-salon-cocina","alt":"El salón del Amarillo con la cocina al fondo","e":"Salón","anchos":[500],"ancho":500,"alto":281},{"n":"amarillo-cocina","alt":"La cocina del Amarillo: azulejo amarillo, placa, microondas y lavadora","e":"Cocina","anchos":[708],"ancho":708,"alto":449}]},"naranja":{"nombre":"Naranja","fotos":[{"n":"naranja-dormitorio-grande","alt":"Dormitorio de matrimonio del Naranja: pared naranja, cabecero de forja y la ventana de madera","e":"Dormitorio","anchos":[800,1187],"ancho":1187,"alto":662},{"n":"naranja-dormitorio-2","alt":"La cama de matrimonio del Naranja con el armario de madera","e":"Dormitorio","anchos":[500],"ancho":500,"alto":281},{"n":"naranja-dormitorio-3","alt":"La habitación de las dos camas individuales del Naranja","e":"Dormitorio","anchos":[500],"ancho":500,"alto":281},{"n":"naranja-salon","alt":"Salón del Naranja: mesa de madera, chimenea negra, sofá y una cortina larga","e":"Salón","anchos":[500],"ancho":500,"alto":281},{"n":"naranja-cocina","alt":"La cocina del Naranja, blanca, con la mesa de madera y la pared de rayas naranjas y blancas","e":"Cocina","anchos":[500],"ancho":500,"alto":281}]},"azul":{"nombre":"Azul","fotos":[{"n":"azul-salon-grande","alt":"Salón del Azul: pared de rayas azules y blancas, sofá, butaca de mimbre, mesa y la cocina a la derecha","e":"Salón","anchos":[800,1182],"ancho":1182,"alto":665},{"n":"azul-dormitorio-grande","alt":"Dormitorio del Azul: pared azul, piedra vista bajo el techo inclinado y la ventana de madera","e":"Dormitorio","anchos":[800,1182],"ancho":1182,"alto":665},{"n":"azul-salon-ta","alt":"El salón del Azul con la luz de la ventana grande y las lámparas blancas","e":"Salón","anchos":[708],"ancho":708,"alto":449},{"n":"azul-dormitorio-2","alt":"El otro dormitorio del Azul, con piedra vista y rayas azules junto a la ventana","e":"Dormitorio","anchos":[500],"ancho":500,"alto":281},{"n":"azul-dormitorio-3","alt":"Cama de matrimonio del Azul contra la pared de piedra","e":"Dormitorio","anchos":[500],"ancho":500,"alto":281},{"n":"azul-cocina","alt":"La cocina del Azul, abierta al salón, con el pasillo al fondo","e":"Cocina","anchos":[500],"ancho":500,"alto":281}]},"rojo":{"nombre":"Rojo","fotos":[{"n":"rojo-salon","alt":"Salón abuhardillado del Rojo: rayas rojas y blancas, vigas de madera, sofá y butaca de mimbre","e":"Salón-cocina","anchos":[500],"ancho":500,"alto":281},{"n":"rojo-salon-2","alt":"El salón del Rojo con la mesa de comer y la chimenea","e":"Salón-cocina","anchos":[500],"ancho":500,"alto":281},{"n":"rojo-cocina","alt":"La cocina del Rojo, en el mismo salón, con la pared roja","e":"Salón-cocina","anchos":[500],"ancho":500,"alto":281},{"n":"rojo-dormitorio","alt":"Dormitorio del Rojo bajo el techo inclinado, con la pared de rayas rojas y blancas","e":"Dormitorio","anchos":[500],"ancho":500,"alto":281},{"n":"rojo-dormitorio-2","alt":"La cama de matrimonio del Rojo y el armario de madera","e":"Dormitorio","anchos":[500],"ancho":500,"alto":281}]},"naranja-buhardilla":{"nombre":"Naranja abuhardillado","fotos":[{"n":"naranja-buhardilla-dormitorio","alt":"Dormitorio del Naranja abuhardillado con la pared de rayas naranjas y blancas y la ventana en el tejado","e":"Dormitorio","anchos":[500],"ancho":500,"alto":281},{"n":"naranja-buhardilla-dormitorio-2","alt":"La cama de matrimonio del Naranja abuhardillado bajo el techo inclinado","e":"Dormitorio","anchos":[500],"ancho":500,"alto":281},{"n":"naranja-buhardilla-dormitorio-3","alt":"Otro dormitorio del Naranja abuhardillado, con el armario de madera","e":"Dormitorio","anchos":[500],"ancho":500,"alto":281},{"n":"naranja-buhardilla-salon","alt":"Salón-cocina del Naranja abuhardillado bajo las vigas, con el sofá y la mesa de madera","e":"Salón-cocina","anchos":[500],"ancho":500,"alto":281},{"n":"naranja-buhardilla-cocina","alt":"La cocina y la chimenea del Naranja abuhardillado, con la pared naranja","e":"Salón-cocina","anchos":[500],"ancho":500,"alto":281}]}}</script>
+<script type="application/json" id="datos-reserva">{"booking":"https://www.booking.com/hotel/es/apartamentos-lagos-de-saliencia.es.html","contacto":{"tel":"+34660615002","telTxt":"660 615 002","correo":"lagosdesaliencia@gmail.com"},"minimoNoches":2,"apartamentos":[{"id":"amarillo","nombre":"Amarillo","color":"amarillo","precio":100,"personas":2,"room":"242608004","rayas":true,"abuhardillado":false},{"id":"naranja","nombre":"Naranja","color":"naranja","precio":140,"personas":4,"room":"242608005","rayas":false,"abuhardillado":false},{"id":"azul","nombre":"Azul","color":"azul-apto","precio":140,"personas":4,"room":"242608003","rayas":true,"abuhardillado":false},{"id":"rojo","nombre":"Rojo","color":"rojo","precio":100,"personas":2,"room":"242608001","rayas":true,"abuhardillado":true},{"id":"naranja-buhardilla","nombre":"Naranja abuhardillado","color":"naranja-buhardilla","precio":140,"personas":4,"room":"242608002","rayas":true,"abuhardillado":true}]}</script>
+<script type="application/json" id="datos-distancias">{"fecha":"2026-11-27","casa":{"lat":43.088234,"lon":-6.143194,"fuente":"data/lugar-casa.json (Lugar 3D: Dirección General del Catastro (INSPIRE wfsBU y Consulta_DNPRC, 2026-11-27); ortofoto PNOA (© IGN, CC BY 4.0); cota del MDT05 del IGN (CC BY 4.0). Comprobación en LUGAR.md, «La casa».)"},"sitios":[{"id":"farrapona","nombre":"Alto de La Farrapona","tipo":"El aparcamiento del puerto: desde aquí, a pie a los lagos","icono":"montana","lat":43.05706,"lon":-6.09039,"km":7.6,"min":15,"carreteras":["SD-2"]},{"id":"pola","nombre":"Pola de Somiedo","tipo":"La capital del concejo: tiendas, farmacia y centro de salud","icono":"ciudad","lat":43.09315,"lon":-6.25725,"km":15.2,"min":23,"carreteras":["SD-1","AS-227"]},{"id":"centro","nombre":"Centro de Interpretación del Parque","tipo":"Información del Parque Natural, en Pola de Somiedo","icono":"info","lat":43.09229,"lon":-6.2562,"km":15.34,"min":23,"carreteras":["SD-1","AS-227"]},{"id":"valle","nombre":"Valle de Lago","tipo":"De aquí sale la senda al Lago del Valle","icono":"lago","lat":43.07309,"lon":-6.20105,"km":23.21,"min":35,"carreteras":["SD-1","AS-227"]},{"id":"vildas","nombre":"Villar de Vildas","tipo":"De aquí se sube a pie a la braña de La Pornacal","icono":"pie","lat":43.09081,"lon":-6.3364,"km":33.97,"min":48,"carreteras":["SD-1","AS-227"]},{"id":"veigas","nombre":"Veigas","tipo":"El Ecomuseo de Somiedo está en este pueblo (no figura en el mapa: se mide hasta el pueblo)","icono":"museo","lat":43.10373,"lon":-6.21469,"km":8.3,"min":13,"carreteras":["SD-1"]},{"id":"puerto","nombre":"Puerto de Somiedo","tipo":"El alto hacia León, a 1.485 m","icono":"montana","lat":43.03035,"lon":-6.23124,"km":26.49,"min":37,"carreteras":["SD-1","AS-227"]},{"id":"prehistoria","nombre":"Parque de la Prehistoria","tipo":"Museo de arte rupestre, en Teverga","icono":"museo","lat":43.13678,"lon":-6.07605,"km":42.19,"min":53,"carreteras":["SD-1","AS-227","AS-265","AS-228"]},{"id":"casaoso","nombre":"Casa del Oso","tipo":"Centro de la Fundación Oso Pardo, en Proaza","icono":"parque","lat":43.25648,"lon":-6.01181,"km":53.87,"min":67,"carreteras":["SD-1","AS-227","AS-265","AS-228"]},{"id":"belmonte","nombre":"Belmonte de Miranda","tipo":"La villa del valle del Pigüeña, de camino a Oviedo","icono":"ciudad","lat":43.28305,"lon":-6.21765,"km":37.85,"min":47,"carreteras":["SD-1","AS-227"]},{"id":"villablino","nombre":"Villablino","tipo":"Laciana, al otro lado del puerto (León)","icono":"ciudad","lat":42.93887,"lon":-6.31834,"km":47,"min":60,"carreteras":["SD-1","AS-227","LE-495","LE-491","CL-626"]},{"id":"oviedo","nombre":"Oviedo","tipo":"Ciudad","icono":"ciudad","lat":43.36186,"lon":-5.84836,"km":86.48,"min":91,"carreteras":["SD-1","AS-227","AS-15","A-63","N-630"]},{"id":"aeropuerto","nombre":"Aeropuerto de Asturias","tipo":"Aeropuerto","icono":"avion","lat":43.5616,"lon":-6.03307,"km":80.96,"min":92,"carreteras":["SD-1","AS-227","AS-15","AS-16","A-8","AI-82"]},{"id":"leon","nombre":"León","tipo":"Ciudad","icono":"ciudad","lat":42.599,"lon":-5.56824,"km":100.89,"min":112,"carreteras":["SD-2","LE-2401","LE-481","CL-626","AP-66","N-120"]}]}</script>
+<script src="js/ahora.js?v=828f02ea" defer></script>
+<script src="js/portada.js?v=a1da2e6b" defer></script>
+<script src="js/distancias.js?v=53c42d65" defer></script>
+<script src="js/reserva.js?v=ebfe7fe5" defer></script>
+<script src="js/lugar.js?v=0d2d6500" defer></script>
+<script src="js/main.js?v=132f397f" defer></script>
+</body>
+</html>

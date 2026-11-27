@@ -1,0 +1,366 @@
+[
+ {
+  "nombre": "fachada-verano",
+  "origen": "facebook/perfil-fachada.jpg",
+  "apto": "casa",
+  "estancia": "fuera",
+  "alt": "La casa en verano: planta baja de piedra con la puerta de madera, la galería de madera acristalada encima, el cuerpo de la izquierda pintado de azul cobalto y tres buhardillas en el tejado, con la ladera verde detrás",
+  "ancho": 720,
+  "alto": 720,
+  "anchos": [
+   720
+  ]
+ },
+ {
+  "nombre": "fachada-nieve",
+  "origen": "turismo-asturias/AR0517_LagosdeSaliencia_1.jpg",
+  "apto": "casa",
+  "estancia": "fuera",
+  "alt": "La misma fachada en invierno, con nieve en el tejado y en las peñas de detrás",
+  "ancho": 708,
+  "alto": 449,
+  "anchos": [
+   708
+  ]
+ },
+ {
+  "nombre": "amarillo-dormitorio-grande",
+  "origen": "web/apartamentos__apartamento-2-habitacion-1-lagos-de-saliencia-somiedo.jpg",
+  "apto": "amarillo",
+  "estancia": "dormitorio",
+  "alt": "Dormitorio del Amarillo: pared de mostaza, piedra vista encima del cabecero, colcha blanca con manta de punto y la ventana de contraventanas de madera",
+  "ancho": 1182,
+  "alto": 665,
+  "anchos": [
+   800,
+   1182
+  ]
+ },
+ {
+  "nombre": "amarillo-dormitorio-ta",
+  "origen": "turismo-asturias/AR0517_LagosdeSaliencia_3.jpg",
+  "apto": "amarillo",
+  "estancia": "dormitorio",
+  "alt": "El dormitorio del Amarillo visto desde la puerta, con la ventana abierta al verde",
+  "ancho": 708,
+  "alto": 449,
+  "anchos": [
+   708
+  ]
+ },
+ {
+  "nombre": "amarillo-dormitorio-2",
+  "origen": "web/apartamentos__amarillo__thumb__habitacion-2.jpg",
+  "apto": "amarillo",
+  "estancia": "dormitorio",
+  "alt": "La cama del Amarillo junto a la pared de rayas amarillas y blancas",
+  "ancho": 500,
+  "alto": 281,
+  "anchos": [
+   500
+  ]
+ },
+ {
+  "nombre": "amarillo-dormitorio-3",
+  "origen": "web/apartamentos__amarillo__thumb__habitacion.jpg",
+  "apto": "amarillo",
+  "estancia": "dormitorio",
+  "alt": "Dormitorio del Amarillo con el armario de madera al lado de la cama",
+  "ancho": 500,
+  "alto": 281,
+  "anchos": [
+   500
+  ]
+ },
+ {
+  "nombre": "amarillo-salon",
+  "origen": "web/apartamentos__amarillo__thumb__salon.jpg",
+  "apto": "amarillo",
+  "estancia": "salon",
+  "alt": "Salón del Amarillo: sofá gris, butaca de mimbre y la chimenea negra delante de la pared de piedra",
+  "ancho": 500,
+  "alto": 281,
+  "anchos": [
+   500
+  ]
+ },
+ {
+  "nombre": "amarillo-salon-cocina",
+  "origen": "web/apartamentos__amarillo__thumb__salon-cocina.jpg",
+  "apto": "amarillo",
+  "estancia": "salon",
+  "alt": "El salón del Amarillo con la cocina al fondo",
+  "ancho": 500,
+  "alto": 281,
+  "anchos": [
+   500
+  ]
+ },
+ {
+  "nombre": "amarillo-cocina",
+  "origen": "turismo-asturias/AR0517_LagosdeSaliencia_4.jpg",
+  "apto": "amarillo",
+  "estancia": "cocina",
+  "alt": "La cocina del Amarillo: azulejo amarillo, placa, microondas y lavadora",
+  "ancho": 708,
+  "alto": 449,
+  "anchos": [
+   708
+  ]
+ },
+ {
+  "nombre": "naranja-dormitorio-grande",
+  "origen": "web/apartamentos__apartamento-3-habitacion-2-lagos-de-saliencia-somiedo.jpg",
+  "apto": "naranja",
+  "estancia": "dormitorio",
+  "alt": "Dormitorio de matrimonio del Naranja: pared naranja, cabecero de forja y la ventana de madera",
+  "ancho": 1187,
+  "alto": 662,
+  "anchos": [
+   800,
+   1187
+  ]
+ },
+ {
+  "nombre": "naranja-dormitorio-2",
+  "origen": "web/apartamentos__naranja__thumb__habitacion-4.jpg",
+  "apto": "naranja",
+  "estancia": "dormitorio",
+  "alt": "La cama de matrimonio del Naranja con el armario de madera",
+  "ancho": 500,
+  "alto": 281,
+  "anchos": [
+   500
+  ]
+ },
+ {
+  "nombre": "naranja-dormitorio-3",
+  "origen": "web/apartamentos__naranja__thumb__habitacion-5.jpg",
+  "apto": "naranja",
+  "estancia": "dormitorio",
+  "alt": "La habitación de las dos camas individuales del Naranja",
+  "ancho": 500,
+  "alto": 281,
+  "anchos": [
+   500
+  ]
+ },
+ {
+  "nombre": "naranja-salon",
+  "origen": "web/apartamentos__naranja__thumb__salon.jpg",
+  "apto": "naranja",
+  "estancia": "salon",
+  "alt": "Salón del Naranja: mesa de madera, chimenea negra, sofá y una cortina larga",
+  "ancho": 500,
+  "alto": 281,
+  "anchos": [
+   500
+  ]
+ },
+ {
+  "nombre": "naranja-cocina",
+  "origen": "web/apartamentos__naranja__thumb__cocina.jpg",
+  "apto": "naranja",
+  "estancia": "cocina",
+  "alt": "La cocina del Naranja, blanca, con la mesa de madera y la pared de rayas naranjas y blancas",
+  "ancho": 500,
+  "alto": 281,
+  "anchos": [
+   500
+  ]
+ },
+ {
+  "nombre": "azul-salon-grande",
+  "origen": "web/apartamentos__apartamento-4-salon-lagos-de-saliencia-somiedo.jpg",
+  "apto": "azul",
+  "estancia": "salon",
+  "alt": "Salón del Azul: pared de rayas azules y blancas, sofá, butaca de mimbre, mesa y la cocina a la derecha",
+  "ancho": 1182,
+  "alto": 665,
+  "anchos": [
+   800,
+   1182
+  ]
+ },
+ {
+  "nombre": "azul-dormitorio-grande",
+  "origen": "web/apartamentos__apartamento-4-habitacion-1-lagos-de-saliencia-somiedo.jpg",
+  "apto": "azul",
+  "estancia": "dormitorio",
+  "alt": "Dormitorio del Azul: pared azul, piedra vista bajo el techo inclinado y la ventana de madera",
+  "ancho": 1182,
+  "alto": 665,
+  "anchos": [
+   800,
+   1182
+  ]
+ },
+ {
+  "nombre": "azul-salon-ta",
+  "origen": "turismo-asturias/AR0517_LagosdeSaliencia_2.jpg",
+  "apto": "azul",
+  "estancia": "salon",
+  "alt": "El salón del Azul con la luz de la ventana grande y las lámparas blancas",
+  "ancho": 708,
+  "alto": 449,
+  "anchos": [
+   708
+  ]
+ },
+ {
+  "nombre": "azul-dormitorio-2",
+  "origen": "web/apartamentos__azul__thumb__habitacion.jpg",
+  "apto": "azul",
+  "estancia": "dormitorio",
+  "alt": "El otro dormitorio del Azul, con piedra vista y rayas azules junto a la ventana",
+  "ancho": 500,
+  "alto": 281,
+  "anchos": [
+   500
+  ]
+ },
+ {
+  "nombre": "azul-dormitorio-3",
+  "origen": "web/apartamentos__azul__thumb__habitacion-5.jpg",
+  "apto": "azul",
+  "estancia": "dormitorio",
+  "alt": "Cama de matrimonio del Azul contra la pared de piedra",
+  "ancho": 500,
+  "alto": 281,
+  "anchos": [
+   500
+  ]
+ },
+ {
+  "nombre": "azul-cocina",
+  "origen": "web/apartamentos__azul__thumb__salon-cocina.jpg",
+  "apto": "azul",
+  "estancia": "cocina",
+  "alt": "La cocina del Azul, abierta al salón, con el pasillo al fondo",
+  "ancho": 500,
+  "alto": 281,
+  "anchos": [
+   500
+  ]
+ },
+ {
+  "nombre": "rojo-salon",
+  "origen": "web/apartamentos__rojo__thumb__salon.jpg",
+  "apto": "rojo",
+  "estancia": "salon",
+  "alt": "Salón abuhardillado del Rojo: rayas rojas y blancas, vigas de madera, sofá y butaca de mimbre",
+  "ancho": 500,
+  "alto": 281,
+  "anchos": [
+   500
+  ]
+ },
+ {
+  "nombre": "rojo-salon-2",
+  "origen": "web/apartamentos__rojo__thumb__salon-2.jpg",
+  "apto": "rojo",
+  "estancia": "salon",
+  "alt": "El salón del Rojo con la mesa de comer y la chimenea",
+  "ancho": 500,
+  "alto": 281,
+  "anchos": [
+   500
+  ]
+ },
+ {
+  "nombre": "rojo-cocina",
+  "origen": "web/apartamentos__rojo__thumb__cocina.jpg",
+  "apto": "rojo",
+  "estancia": "salon",
+  "alt": "La cocina del Rojo, en el mismo salón, con la pared roja",
+  "ancho": 500,
+  "alto": 281,
+  "anchos": [
+   500
+  ]
+ },
+ {
+  "nombre": "rojo-dormitorio",
+  "origen": "web/apartamentos__rojo__thumb__habitacion.jpg",
+  "apto": "rojo",
+  "estancia": "dormitorio",
+  "alt": "Dormitorio del Rojo bajo el techo inclinado, con la pared de rayas rojas y blancas",
+  "ancho": 500,
+  "alto": 281,
+  "anchos": [
+   500
+  ]
+ },
+ {
+  "nombre": "rojo-dormitorio-2",
+  "origen": "web/apartamentos__rojo__thumb__habitacion-2.jpg",
+  "apto": "rojo",
+  "estancia": "dormitorio",
+  "alt": "La cama de matrimonio del Rojo y el armario de madera",
+  "ancho": 500,
+  "alto": 281,
+  "anchos": [
+   500
+  ]
+ },
+ {
+  "nombre": "naranja-buhardilla-dormitorio",
+  "origen": "web/apartamentos__naranja-2__thumb__habitacion.jpg",
+  "apto": "naranja-buhardilla",
+  "estancia": "dormitorio",
+  "alt": "Dormitorio del Naranja abuhardillado con la pared de rayas naranjas y blancas y la ventana en el tejado",
+  "ancho": 500,
+  "alto": 281,
+  "anchos": [
+   500
+  ]
+ },
+ {
+  "nombre": "naranja-buhardilla-dormitorio-2",
+  "origen": "web/apartamentos__naranja-2__thumb__habitacion-3.jpg",
+  "apto": "naranja-buhardilla",
+  "estancia": "dormitorio",
+  "alt": "La cama de matrimonio del Naranja abuhardillado bajo el techo inclinado",
+  "ancho": 500,
+  "alto": 281,
+  "anchos": [
+   500
+  ]
+ },
+ {
+  "nombre": "naranja-buhardilla-dormitorio-3",
+  "origen": "web/apartamentos__naranja-2__thumb__habitacion-4.jpg",
+  "apto": "naranja-buhardilla",
+  "estancia": "dormitorio",
+  "alt": "Otro dormitorio del Naranja abuhardillado, con el armario de madera",
+  "ancho": 500,
+  "alto": 281,
+  "anchos": [
+   500
+  ]
+ },
+ {
+  "nombre": "naranja-buhardilla-salon",
+  "origen": "web/apartamentos__naranja-2__thumb__hall.jpg",
+  "apto": "naranja-buhardilla",
+  "estancia": "salon",
+  "alt": "Salón-cocina del Naranja abuhardillado bajo las vigas, con el sofá y la mesa de madera",
+  "ancho": 500,
+  "alto": 281,
+  "anchos": [
+   500
+  ]
+ },
+ {
+  "nombre": "naranja-buhardilla-cocina",
+  "origen": "web/apartamentos__naranja-2__thumb__cocina.jpg",
+  "apto": "naranja-buhardilla",
+  "estancia": "salon",
+  "alt": "La cocina y la chimenea del Naranja abuhardillado, con la pared naranja",
+  "ancho": 500,
+  "alto": 281,
+  "anchos": [
+   500
+  ]
+ }
+]

@@ -1,0 +1,70 @@
+{
+ "_fuente": "ref/DATOS-SALIENCIA.md (2026-11-27). Lo que no está ahí no se pone: va a PENDIENTES.md o sale «por confirmar».",
+ "nombre": "Lagos de Saliencia",
+ "lema": "Apartamentos Rurales de máxima categoría",
+ "registro": "AR0517",
+ "llaves": 3,
+ "abierto": "Abierto todo el año",
+ "lugar": { "calle": "La Torre s/n", "cp": "33840", "pueblo": "Saliencia", "municipio": "Somiedo", "provincia": "Asturias" },
+ "gpsTurismo": { "lat": 43.0881539, "lon": -6.1432806, "fuente": "Turismo Asturias, ficha AR0517 (sin comprobar contra el Catastro)" },
+ "contacto": {
+  "telefono": { "texto": "660 615 002", "tel": "+34660615002" },
+  "otrosTelefonos": ["985 287 733", "636 027 762"],
+  "correo": "lagosdesaliencia@gmail.com",
+  "facebook": "https://www.facebook.com/lagosdesaliencia",
+  "web": "https://lagosdesaliencia.com/"
+ },
+ "booking": "https://www.booking.com/hotel/es/apartamentos-lagos-de-saliencia.es.html",
+ "titular": "[titular por confirmar]",
+ "apartamentos": [
+  {
+   "id": "amarillo", "nombre": "Amarillo", "corto": "Amarillo", "precio": 100, "personas": 2, "dormitorios": 1,
+   "camas": ["dos camas en la misma habitación"], "nCamas": 2,
+   "texto": "Una habitación con dos camas, salón y cocina, en amarillo: paredes de mostaza, una con rayas amarillas y blancas, y piedra vista sobre la cama.",
+   "estancias": "Dormitorio, salón y cocina", "abuhardillado": false, "rayas": true, "room": "242608004",
+   "foto": "amarillo-dormitorio-grande"
+  },
+  {
+   "id": "naranja", "nombre": "Naranja", "corto": "Naranja", "precio": 140, "personas": 4, "dormitorios": 2,
+   "camas": ["una cama de matrimonio", "dos camas individuales"], "nCamas": 3,
+   "texto": "Dos habitaciones, una con cama de matrimonio y otra con dos individuales, salón y cocina, en naranja con piedra vista.",
+   "estancias": "Dos dormitorios, salón y cocina", "abuhardillado": false, "rayas": false, "room": "242608005",
+   "foto": "naranja-dormitorio-grande"
+  },
+  {
+   "id": "azul", "nombre": "Azul", "corto": "Azul", "precio": 140, "personas": 4, "dormitorios": 2,
+   "camas": ["una cama de matrimonio", "otra cama de matrimonio"], "nCamas": 2,
+   "texto": "Dos habitaciones con cama de matrimonio y un salón con cocina abierta, en azul: el salón a rayas azules y blancas.",
+   "estancias": "Dos dormitorios y salón con cocina", "abuhardillado": false, "rayas": true, "room": "242608003",
+   "foto": "azul-salon-grande"
+  },
+  {
+   "id": "rojo", "nombre": "Rojo", "corto": "Rojo", "precio": 100, "personas": 2, "dormitorios": 1,
+   "camas": ["una cama de matrimonio"], "nCamas": 1,
+   "texto": "Abuhardillado: una habitación con cama de matrimonio y un salón-cocina bajo las vigas, con rayas rojas y blancas.",
+   "estancias": "Dormitorio y salón-cocina", "abuhardillado": true, "rayas": true, "room": "242608001",
+   "foto": "rojo-salon"
+  },
+  {
+   "id": "naranja-buhardilla", "nombre": "Naranja abuhardillado", "corto": "Naranja abuhardillado", "precio": 140, "personas": 4, "dormitorios": 2,
+   "camas": ["una cama de matrimonio", "dos camas individuales"], "nCamas": 3,
+   "texto": "Abuhardillado: una habitación con cama de matrimonio y otra con dos individuales, y un salón-cocina bajo la pendiente del tejado.",
+   "estancias": "Dos dormitorios y salón-cocina", "abuhardillado": true, "rayas": true, "room": "242608002",
+   "foto": "naranja-buhardilla-dormitorio"
+  }
+ ],
+ "comun": [
+  { "id": "sauna", "icono": "sauna", "nombre": "Sauna", "detalle": "Para todos los huéspedes de la casa." },
+  { "id": "gimnasio", "icono": "gimnasio", "nombre": "Gimnasio", "detalle": "Para todos los huéspedes de la casa." },
+  { "id": "terraza", "icono": "terraza", "nombre": "Terraza", "detalle": "Para todos los huéspedes de la casa." }
+ ],
+ "enCada": [
+  { "icono": "fuego", "nombre": "Chimenea", "detalle": "En el salón de cada apartamento." },
+  { "icono": "cocina", "nombre": "Cocina completamente equipada", "detalle": "Con lavadora (según Turismo Asturias)." },
+  { "icono": "calefaccion", "nombre": "Calefacción", "detalle": "En todo el apartamento." },
+  { "icono": "cama", "nombre": "Colchón de excelente calidad", "detalle": "Con ropa de cama puesta." },
+  { "icono": "toalla", "nombre": "Toallas", "detalle": "Y baño con ducha." },
+  { "icono": "tele", "nombre": "Salón con televisión", "detalle": "Turismo Asturias cita también televisión en la habitación." }
+ ],
+ "minimoNochesSupuesto": 2
+}

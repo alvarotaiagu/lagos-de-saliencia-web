@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Propuesta de web para Lagos de Saliencia (apartamentos rurales, Saliencia, Somiedo). No la han encargado: maqueta
+     local, sin publicar. Se edita este *.src.html; index.html lo genera construir.mjs. -->
+<title>Lagos de Saliencia · Cinco apartamentos rurales en Saliencia, Somiedo</title>
+<meta name="description" content="Cinco apartamentos rurales de 3 llaves en Saliencia (Somiedo, Asturias), cada uno pintado de su color, con sauna, gimnasio y terraza, debajo de los lagos de Saliencia.">
+<meta property="og:title" content="Lagos de Saliencia · Apartamentos rurales en Somiedo">
+<meta property="og:description" content="Una casa de piedra con el cuerpo azul y cinco apartamentos, cada uno de su color. Saliencia, Somiedo.">
+<!--parte:partes/cabeza.html-->
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<!--parte:partes/iconos.html-->
+<!--parte:partes/cabecera.html-->
+
+<main id="contenido">
+
+  <!-- Portada, «La casa» y los apartamentos van en un mismo envoltorio: la capa del muestrario (js/portada.js) es
+       pegajosa dentro de él y lo acompaña hasta el último apartamento. -->
+  <div class="color" id="color">
+
+    <!-- 1. PORTADA «Cada uno, su color»: sobre el azul cobalto de la fachada, las cinco bandas de sus apartamentos.
+         Sin JS o con movimiento reducido: cinco enlaces quietos. Con JS: la banda que tienes debajo se abre en la ficha. -->
+    <section class="portada cobalto" id="inicio" aria-labelledby="t-portada">
+      <div class="portada__in">
+        <div class="portada__texto">
+          <h1 class="portada__tit" id="t-portada"><span>Lagos de</span> <span>Saliencia</span></h1>
+          <p class="portada__sub">Somiedo · <!--llaves--> llaves · cinco apartamentos, cada uno de su color.</p>
+          <p class="portada__acc"><a class="btn btn--blanco" href="#reservar">Ver fechas</a></p>
+        </div>
+        <div class="portada__bandas" data-modulo="portada">
+<!--bandas-->
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. LA CASA: encima del azul aparece la casa -->
+    <section class="casa cobalto" id="casa" aria-labelledby="t-casa">
+<!--casa-->
+    </section>
+
+    <!-- 3. LOS CINCO APARTAMENTOS, con su muestrario de índice -->
+    <section class="aptos" id="apartamentos" aria-labelledby="t-aptos">
+<!--apartamentos-->
+    </section>
+
+  </div>
+
+  <!-- 4. LO QUE COMPARTEN -->
+  <section class="comparten" id="comparten" aria-labelledby="t-comparten">
+<!--comparten-->
+  </section>
+
+  <!-- 5. DE CASA A LOS LAGOS: el hueco del 3D (agente Lugar 3D). El respaldo es de la Web. -->
+  <section class="lugar" id="lugar" aria-labelledby="t-lugar">
+<!--lugar-texto-->
+    <div data-modulo="lugar">
+<!--lugar-respaldo-->
+    </div>
+<!--lugar-pie-->
+  </section>
+
+  <!-- 6 y 7. DESDE LA CASA (el tiempo como bandas) y A PIE Y EN BICI -->
+  <section class="cerca" id="cerca" aria-labelledby="t-cerca">
+<!--cerca-->
+  </section>
+
+  <!-- 8. RESERVAR: el simulador, marcado -->
+  <section class="reservar" id="reservar" aria-labelledby="t-reservar">
+<!--reservar-->
+  </section>
+
+  <!-- 9. CÓMO LLEGAR Y CONTACTO -->
+  <section class="contacto" id="contacto" aria-labelledby="t-contacto">
+<!--contacto-->
+  </section>
+
+</main>
+
+<!--parte:partes/pie.html-->
+
+<!--datos-->
+<script src="js/ahora.js" defer></script>
+<script src="js/portada.js" defer></script>
+<script src="js/distancias.js" defer></script>
+<script src="js/reserva.js" defer></script>
+<script src="js/lugar.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>

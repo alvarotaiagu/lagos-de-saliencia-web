@@ -1,0 +1,35 @@
+/* Lagos de Saliencia · páginas legales y 404 */
+[data-color="amarillo"] { --c: var(--amarillo); } [data-color="naranja"] { --c: var(--naranja); } [data-color="azul-apto"] { --c: var(--azul-apto); }
+[data-color="rojo"] { --c: var(--rojo); } [data-color="naranja-buhardilla"] { --c: var(--naranja-buhardilla); }
+:is(.legal-bandas, .no__bandas) li { --r: 8px; background: var(--c); }
+:is(.legal-bandas, .no__bandas) li[data-rayas] { background-image: repeating-linear-gradient(90deg, var(--c) 0 var(--r), var(--raya) var(--r) calc(var(--r) * 2)); }
+:is(.legal-bandas, .no__bandas) li[data-buhardilla] { clip-path: polygon(0 var(--pend, 14px), 100% 0, 100% 100%, 0 100%); }
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: .7em 1.3em; border: 2px solid transparent; text-decoration: none; font-weight: 650; white-space: nowrap; }
+.btn--blanco { background: #FFFFFF; color: #1F2A78; }
+.btn--linea { border-color: currentColor; color: var(--texto); }
+.legal-cab { background: var(--fondo); color: var(--texto); padding-top: 20px; }
+.legal-cab .env { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-bottom: 20px; }
+.legal-marca { color: var(--texto); text-decoration: none; font-stretch: 75%; font-weight: 780; font-size: 1.5rem; }
+.volver { color: var(--texto); }
+.legal-bandas { list-style: none; display: flex; gap: 6px; height: 56px; width: var(--env); margin: 0 auto; }
+.legal-bandas li { flex: 1; }
+.legal { padding: 56px 0 80px; }
+.legal .env { max-width: 76ch; }
+.legal h1 { font-stretch: 75%; font-weight: 800; font-size: clamp(2.4rem, 6vw, 4rem); line-height: .95; margin-bottom: 28px; }
+.legal h2 { font-stretch: 85%; font-weight: 720; font-size: 1.4rem; margin: 36px 0 12px; }
+.legal dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 20px; margin: 0 0 16px; }
+.legal dt { font-weight: 650; }
+.legal dd { margin: 0; }
+.legal ul { padding-left: 1.2em; display: grid; gap: 8px; margin-bottom: 1em; }
+.aviso { padding: 12px 16px; border: 1px dashed var(--linea-fuerte); background: var(--superficie); }
+.legal-pie { border-top: 1px solid var(--linea); padding: 24px 0 40px; }
+.legal-pie .env { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: .9375rem; }
+.no-hay { min-height: 100svh; display: grid; place-items: center; background: var(--fondo); color: var(--texto); }
+.no { width: var(--env); max-width: 760px; padding: 48px 0; }
+.no__bandas { list-style: none; display: flex; gap: 8px; height: 200px; margin-bottom: 36px; }
+.no__bandas li { flex: 1; --pend: 22px; }
+.no__bandas .no__hueco { background: transparent; outline: 2px dashed var(--linea-fuerte); outline-offset: -2px; }
+.no h1 { font-stretch: 75%; font-weight: 820; font-size: clamp(2.6rem, 7vw, 4.6rem); line-height: .92; margin-bottom: 18px; }
+.no p { color: var(--texto-suave); max-width: 52ch; }
+.no p:last-child { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.no .btn--linea { color: var(--texto); }

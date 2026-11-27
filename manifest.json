@@ -1,0 +1,21 @@
+{
+ "name": "Lagos de Saliencia · Apartamentos rurales",
+ "short_name": "Lagos de Saliencia",
+ "lang": "es",
+ "start_url": "./",
+ "display": "browser",
+ "background_color": "#3342B4",
+ "theme_color": "#3342B4",
+ "icons": [
+  {
+   "src": "marca/icono-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "marca/apple-touch-icon.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  }
+ ]
+}
